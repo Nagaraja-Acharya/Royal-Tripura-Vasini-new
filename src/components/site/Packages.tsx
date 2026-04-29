@@ -1,0 +1,151 @@
+import { Check } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+
+const packages = [
+  {
+    name: "Intimate",
+    subtitle: "Up to 150 Guests",
+    price: "On Request",
+    accent: "border-gold/30",
+    highlight: false,
+    features: [
+      "Exclusive hall access — 6 hours",
+      "Elegant stage with basic décor",
+      "Air-conditioned comfort",
+      "Dedicated event coordinator",
+      "Parking for 50 vehicles",
+      "Power backup throughout",
+      "Basic sound system",
+    ],
+  },
+  {
+    name: "Grand",
+    subtitle: "Up to 350 Guests",
+    price: "On Request",
+    accent: "border-gold",
+    highlight: true,
+    features: [
+      "Exclusive hall access — 10 hours",
+      "Premium stage with floral mandap",
+      "Full air-conditioned comfort",
+      "Senior event director",
+      "Parking for 100 vehicles",
+      "Uninterrupted power backup",
+      "Professional sound & lighting",
+      "Bridal suite access",
+      "Welcome drink service",
+    ],
+  },
+  {
+    name: "Royal",
+    subtitle: "Up to 500+ Guests",
+    price: "On Request",
+    accent: "border-gold/30",
+    highlight: false,
+    features: [
+      "Exclusive hall access — Full day",
+      "Bespoke stage & décor design",
+      "Full air-conditioned comfort",
+      "Dedicated team of 3 coordinators",
+      "Valet parking — 150 vehicles",
+      "Redundant power systems",
+      "Cinematic sound & lighting rig",
+      "Bridal & groom suite",
+      "Catering partner coordination",
+      "Live floral arrangements",
+    ],
+  },
+];
+
+export function Packages() {
+  return (
+    <section className="relative bg-noir text-ivory py-24 sm:py-32 lg:py-44 overflow-hidden grain">
+      {/* Background glow */}
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 h-[600px] w-[800px] rounded-full bg-maroon/20 blur-[160px] pointer-events-none" />
+
+      <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-12">
+
+        {/* Header */}
+        <div className="text-center max-w-2xl mx-auto reveal mb-16 sm:mb-24">
+          <div className="inline-flex items-center gap-3 sm:gap-4 text-gold/80">
+            <span className="h-px w-10 sm:w-12 bg-gold/40" />
+            <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.5em]">Tailored for You</span>
+            <span className="h-px w-10 sm:w-12 bg-gold/40" />
+          </div>
+          <h2 className="mt-8 display-xl text-ivory text-4xl sm:text-5xl lg:text-7xl">
+            Choose your<br />
+            <span className="display-italic text-gradient-gold">celebration.</span>
+          </h2>
+          <p className="mt-6 sm:mt-8 font-serif italic text-ivory/65 text-base sm:text-lg">
+            Three curated packages — each a complete experience, each priced to honour your occasion.
+          </p>
+        </div>
+
+        {/* Cards */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 reveal-stagger">
+          {packages.map((pkg, i) => (
+            <div
+              key={pkg.name}
+              className={`reveal relative flex flex-col border ${pkg.accent} transition-all duration-700 group ${
+                pkg.highlight
+                  ? "bg-gradient-to-b from-maroon-deep to-noir shadow-gold"
+                  : "bg-noir/60 hover:bg-maroon-deep/30"
+              }`}
+              style={{ ["--i" as never]: i }}
+            >
+              {pkg.highlight && (
+                <div className="absolute -top-px inset-x-0 h-px bg-gradient-gold" />
+              )}
+              {pkg.highlight && (
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-gold px-4 py-1">
+                  <span className="font-mark text-[9px] uppercase tracking-[0.4em] text-noir">Most Popular</span>
+                </div>
+              )}
+
+              <div className="p-8 sm:p-10 flex-1 flex flex-col">
+                {/* Package name */}
+                <div>
+                  <h3 className={`font-display text-4xl sm:text-5xl ${pkg.highlight ? "text-gradient-gold" : "text-ivory"}`}>
+                    {pkg.name}
+                  </h3>
+                  <div className="mt-2 font-mark text-[10px] uppercase tracking-[0.4em] text-gold/60">{pkg.subtitle}</div>
+                  <div className="mt-6 h-px w-full bg-gold/15" />
+                </div>
+
+                {/* Features */}
+                <ul className="mt-8 space-y-4 flex-1">
+                  {pkg.features.map((f) => (
+                    <li key={f} className="flex items-start gap-3">
+                      <div className="mt-0.5 h-4 w-4 shrink-0 border border-gold/40 grid place-items-center">
+                        <Check className="h-2.5 w-2.5 text-gold" strokeWidth={2.5} />
+                      </div>
+                      <span className="font-serif text-ivory/75 text-sm sm:text-[15px] leading-relaxed">{f}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                {/* Price + CTA */}
+                <div className="mt-10 pt-8 border-t border-gold/15">
+                  <div className="font-mark text-[10px] uppercase tracking-[0.4em] text-gold/60 mb-1">Pricing</div>
+                  <div className="font-display text-2xl text-ivory">{pkg.price}</div>
+                  <Link
+                    to="/contact"
+                    className={`mt-6 btn-gold w-full text-center block ${
+                      pkg.highlight ? "!border-gold !text-gold hover:!text-noir" : "!border-gold/50 !text-gold/80 hover:!text-noir hover:!border-gold"
+                    }`}
+                  >
+                    <span>Enquire Now</span>
+                  </Link>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <p className="mt-12 text-center font-serif italic text-ivory/40 text-sm">
+          All packages are fully customisable. Contact us for bespoke requirements.
+        </p>
+      </div>
+    </section>
+  );
+}
