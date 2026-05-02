@@ -6,7 +6,7 @@ export function Footer() {
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold to-transparent" />
 
       <div className="absolute -bottom-20 left-1/2 -translate-x-1/2 font-display italic text-[12rem] sm:text-[16rem] lg:text-[24rem] leading-none text-gold/[0.04] select-none pointer-events-none whitespace-nowrap">
-        Sakala
+        Royal
       </div>
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-12">
@@ -15,19 +15,19 @@ export function Footer() {
             <div className="flex items-center gap-3 sm:gap-4">
               <div className="relative h-10 w-10 sm:h-12 sm:w-12 shrink-0">
                 <div className="absolute inset-0 border border-gold/50 rotate-45" />
-                <div className="absolute inset-0 grid place-items-center font-mark text-gold text-base sm:text-lg">S</div>
+                <div className="absolute inset-0 grid place-items-center font-mark text-gold text-base sm:text-lg">R</div>
               </div>
               <div className="leading-none">
-                <div className="font-mark text-ivory text-sm sm:text-base tracking-[0.35em]">SAKALA</div>
-                <div className="text-[8px] sm:text-[9px] uppercase tracking-[0.4em] sm:tracking-[0.45em] text-gold/70 mt-1 sm:mt-1.5">Convention Hall</div>
+                <div className="font-mark text-ivory text-[11px] sm:text-[13px] tracking-[0.25em]">ROYAL TRIPURA VASINI</div>
+                <div className="text-[8px] sm:text-[9px] uppercase tracking-[0.4em] sm:tracking-[0.45em] text-gold/70 mt-1 sm:mt-1.5">Palace · Grand Event Venue</div>
               </div>
             </div>
             <p className="mt-6 sm:mt-8 text-ivory/65 max-w-md font-serif italic text-base sm:text-lg leading-relaxed">
-              "Where every celebration is woven into a tapestry of grandeur, tradition, and timeless elegance."
+              "Where every celebration is woven into a tapestry of grandeur, tradition, and timeless royal elegance."
             </p>
             <div className="mt-6 sm:mt-8 inline-flex items-center gap-3 text-gold/70">
               <span className="h-px w-10 bg-gold/40" />
-              <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em]">Wandse · Karnataka · India</span>
+              <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em]">Tripura · India</span>
             </div>
           </div>
 
@@ -51,25 +51,25 @@ export function Footer() {
           <div className="md:col-span-4">
             <h4 className="font-mark text-[10px] uppercase tracking-[0.4em] text-gold mb-5 sm:mb-6">Visit</h4>
             <address className="not-italic text-[14px] sm:text-[15px] text-ivory/75 font-serif leading-relaxed space-y-2">
-              <div>PQG7+F5V, SH27, Wandse Proper</div>
-              <div>Karnataka 576233, India</div>
+              <div>Royal Tripura Vasini Palace</div>
+              <div>Agartala, Tripura, India</div>
               <div className="pt-3 text-gold/85">+91 98000 00000</div>
-              <div className="text-ivory/65">hello@sakalahall.in</div>
+              <div className="text-ivory/65">hello@royaltripuravasini.in</div>
             </address>
           </div>
         </div>
 
         <div className="mt-14 sm:mt-20 pt-8 border-t border-gold/15 flex flex-col sm:flex-row justify-between gap-3 text-[10px] sm:text-[11px] font-mark uppercase tracking-[0.3em] text-ivory/40">
-          <span>© {new Date().getFullYear()} Sakala Convention Hall</span>
+          <span>© {new Date().getFullYear()} Royal Tripura Vasini</span>
           <span>
             Designed & Developed by{" "}
             <a
-              href="https://namma-designs.vercel.app/"
+              href="https://www.dotdesigntech.com/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gold/60 hover:text-gold transition-colors duration-500"
             >
-              Namma Designs
+              Dot Design
             </a>
           </span>
         </div>

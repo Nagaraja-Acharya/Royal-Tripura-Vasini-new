@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 
 const stats = [
-  { value: 500, suffix: "+", label: "Guests Hosted in Single Setting" },
-  { value: 15, suffix: "", label: "Years of Devoted Hospitality" },
-  { value: 1200, suffix: "+", label: "Celebrations Curated" },
-  { value: 12, suffix: "K", label: "Square Feet of Hall Space" },
+  { value: 7000, suffix: "+", label: "Guests in Main Hall" },
+  { value: 15, suffix: "", label: "Years of Royal Hospitality" },
+  { value: 2000, suffix: "+", label: "Celebrations Curated" },
+  { value: 31, suffix: "", label: "Luxury Palace Rooms" },
 ];
 
 function Counter({ value, suffix }: { value: number; suffix: string }) {
@@ -32,7 +32,7 @@ function Counter({ value, suffix }: { value: number; suffix: string }) {
   }, [value]);
   return (
     <span ref={ref} className="font-display text-5xl sm:text-6xl lg:text-8xl text-gradient-gold leading-none">
-      {n}{suffix}
+      {n.toLocaleString()}{suffix}
     </span>
   );
 }
@@ -52,7 +52,7 @@ export function Stats() {
             <span className="h-px w-10 sm:w-12 bg-gold/40" />
           </div>
           <h2 className="mt-6 sm:mt-8 font-display italic text-2xl sm:text-3xl lg:text-4xl text-ivory/90 max-w-2xl mx-auto px-4">
-            "A measured testament to fifteen years of devoted craft."
+            "A measured testament to fifteen years of devoted royal craft."
           </h2>
         </div>
 

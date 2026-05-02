@@ -1,4 +1,4 @@
-import img06 from "@/SakalaHallPhotos/06.webp";
+import img06 from "@/photos/03.jpg";
 
 const steps = [
   {
@@ -44,7 +44,7 @@ export function Experience() {
               <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.5em]">How It Works</span>
             </div>
             <h2 className="mt-6 sm:mt-8 display-xl text-charcoal text-4xl sm:text-5xl lg:text-7xl leading-[0.95]">
-              The Sakala<br />
+              The Royal<br />
               <span className="display-italic text-gradient-gold">experience.</span>
             </h2>
           </div>
@@ -94,7 +94,7 @@ export function Experience() {
               <div className="absolute -bottom-4 -right-4 h-16 w-16 border-r border-b border-gold/60 z-10" />
               <img
                 src={img06}
-                alt="Sakala hall beautifully decorated"
+                alt="Royal Tripura Vasini hall beautifully decorated"
                 loading="lazy"
                 className="w-full h-[400px] sm:h-[520px] lg:h-[680px] object-cover shadow-luxe"
               />

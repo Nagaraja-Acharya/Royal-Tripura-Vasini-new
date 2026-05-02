@@ -3,56 +3,59 @@ import { Link } from "@tanstack/react-router";
 
 const packages = [
   {
-    name: "Intimate",
-    subtitle: "Up to 150 Guests",
+    name: "Standard",
+    subtitle: "Up to 500 Guests",
     price: "On Request",
     accent: "border-gold/30",
     highlight: false,
     features: [
-      "Exclusive hall access — 6 hours",
+      "Main Hall access — 6 hours",
       "Elegant stage with basic décor",
-      "Air-conditioned comfort",
+      "Fully air-conditioned comfort",
       "Dedicated event coordinator",
-      "Parking for 50 vehicles",
-      "Power backup throughout",
+      "Parking for 500 vehicles",
+      "24/7 power backup",
       "Basic sound system",
+      "CCTV & security coverage",
     ],
   },
   {
-    name: "Grand",
-    subtitle: "Up to 350 Guests",
+    name: "Premium",
+    subtitle: "Up to 3,000 Guests",
     price: "On Request",
     accent: "border-gold",
     highlight: true,
     features: [
-      "Exclusive hall access — 10 hours",
+      "Main Hall access — 10 hours",
       "Premium stage with floral mandap",
       "Full air-conditioned comfort",
       "Senior event director",
-      "Parking for 100 vehicles",
-      "Uninterrupted power backup",
+      "Parking for 1,500 vehicles",
+      "Uninterrupted 24/7 power",
       "Professional sound & lighting",
-      "Bridal suite access",
+      "5 Luxury room access",
+      "Veg & Non-Veg kitchen service",
       "Welcome drink service",
     ],
   },
   {
-    name: "Royal",
-    subtitle: "Up to 500+ Guests",
+    name: "Royal Package",
+    subtitle: "Up to 7,000+ Guests",
     price: "On Request",
     accent: "border-gold/30",
     highlight: false,
     features: [
-      "Exclusive hall access — Full day",
-      "Bespoke stage & décor design",
-      "Full air-conditioned comfort",
-      "Dedicated team of 3 coordinators",
-      "Valet parking — 150 vehicles",
+      "Full venue access — entire day",
+      "Bespoke palace-style décor",
+      "All halls + open ground",
+      "Dedicated team of 5 coordinators",
+      "Full 3,000 car parking",
       "Redundant power systems",
       "Cinematic sound & lighting rig",
-      "Bridal & groom suite",
-      "Catering partner coordination",
+      "10 Luxury rooms for bridal party",
+      "Dual kitchen catering coordination",
       "Live floral arrangements",
+      "24/7 water & power supply",
     ],
   },
 ];
@@ -74,10 +77,10 @@ export function Packages() {
           </div>
           <h2 className="mt-8 display-xl text-ivory text-4xl sm:text-5xl lg:text-7xl">
             Choose your<br />
-            <span className="display-italic text-gradient-gold">celebration.</span>
+            <span className="display-italic text-gradient-gold">royal celebration.</span>
           </h2>
           <p className="mt-6 sm:mt-8 font-serif italic text-ivory/65 text-base sm:text-lg">
-            Three curated packages — each a complete experience, each priced to honour your occasion.
+            Three curated packages — each a complete royal experience, each priced to honour your occasion.
           </p>
         </div>
 

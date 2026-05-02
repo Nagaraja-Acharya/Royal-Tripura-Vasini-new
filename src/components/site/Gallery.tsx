@@ -1,11 +1,11 @@
 import { useState } from "react";
 import { X } from "lucide-react";
-import img01 from "@/SakalaHallPhotos/01.webp";
-import img04 from "@/SakalaHallPhotos/04.webp";
-import img05 from "@/SakalaHallPhotos/05.webp";
-import img06 from "@/SakalaHallPhotos/06.webp";
-import img07 from "@/SakalaHallPhotos/07.webp";
-import img10 from "@/SakalaHallPhotos/10.webp";
+import img01 from "@/photos/01.webp";
+import img04 from "@/photos/04.webp";
+import img05 from "@/photos/05.webp";
+import img06 from "@/photos/03.jpg";
+import img07 from "@/photos/02.jpg";
+import img10 from "@/photos/01.webp";
 
 const items = [
   { src: img01, alt: "Grand hall stage setup", caption: "The Grand Stage" },
@@ -13,7 +13,7 @@ const items = [
   { src: img04, alt: "Convention hall interior", caption: "The Hall" },
   { src: img05, alt: "Elegant hall detail", caption: "Elegance" },
   { src: img07, alt: "Hall ambience", caption: "Ambience" },
-  { src: img10, alt: "Sakala hall venue", caption: "The Venue" },
+  { src: img10, alt: "Royal Tripura Vasini venue", caption: "The Venue" },
 ];
 
 export function Gallery() {
@@ -27,15 +27,15 @@ export function Gallery() {
           <div>
             <div className="flex items-center gap-3 sm:gap-4 text-maroon">
               <span className="h-px w-10 sm:w-12 bg-maroon/40" />
-              <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] sm:tracking-[0.5em]">The Visual Diary</span>
+              <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] sm:tracking-[0.5em]">Royal Visual Diary</span>
             </div>
             <h2 className="mt-6 sm:mt-8 display-xl text-charcoal text-4xl sm:text-5xl lg:text-7xl">
-              Moments captured <br/>
-              in <span className="display-italic text-gradient-gold">golden light.</span>
+              Moments Captured <br/>
+              in <span className="display-italic text-gradient-gold">Royal Light.</span>
             </h2>
           </div>
           <p className="font-serif italic text-charcoal/65 text-base sm:text-lg max-w-md">
-            A curated glimpse — frames borrowed from celebrations that have graced our halls.
+            A curated glimpse — frames borrowed from royal celebrations that have graced our palace halls.
           </p>
         </div>
 

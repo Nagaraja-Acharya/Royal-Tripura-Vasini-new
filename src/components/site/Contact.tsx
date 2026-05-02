@@ -3,7 +3,7 @@ import { MapPin, Phone, Mail, Clock, Navigation } from "lucide-react";
 
 export function Contact() {
   const [sent, setSent] = useState(false);
-  const [form, setForm] = useState({ name: "", phone: "", event: "Wedding", message: "" });
+  const [form, setForm] = useState({ name: "", phone: "", event: "Wedding", date: "", message: "" });
   const upd = (k: string, v: string) => setForm({ ...form, [k]: v });
 
   return (
@@ -25,7 +25,7 @@ export function Contact() {
               <span className="display-italic text-gradient-gold">date.</span>
             </h2>
             <p className="mt-6 sm:mt-8 font-serif italic text-charcoal/70 text-base sm:text-lg">
-              Share a few details — our concierge will respond within four working hours.
+              Share a few details — our royal concierge will respond within four working hours.
             </p>
           </div>
 
@@ -53,16 +53,21 @@ export function Contact() {
                   <input id="phone" type="tel" placeholder=" " value={form.phone} onChange={(e) => upd("phone", e.target.value)} required />
                   <label htmlFor="phone">Phone Number</label>
                 </div>
-                <div className="field has-value sm:col-span-2">
+                <div className="field has-value">
                   <select id="event" value={form.event} onChange={(e) => upd("event", e.target.value)}>
                     <option>Wedding</option>
                     <option>Reception</option>
                     <option>Engagement</option>
                     <option>Birthday Soirée</option>
                     <option>Cultural Program</option>
+                    <option>Corporate Event</option>
                     <option>Other</option>
                   </select>
                   <label htmlFor="event">Occasion</label>
+                </div>
+                <div className={`field ${form.date ? "has-value" : ""}`}>
+                  <input id="date" type="date" placeholder=" " value={form.date} onChange={(e) => upd("date", e.target.value)} />
+                  <label htmlFor="date">Preferred Date</label>
                 </div>
                 <div className={`field sm:col-span-2 ${form.message ? "has-value" : ""}`}>
                   <textarea id="message" rows={4} placeholder=" " value={form.message} onChange={(e) => upd("message", e.target.value)} />
@@ -85,21 +90,21 @@ export function Contact() {
                   Find your way <span className="display-italic text-gradient-gold">to us.</span>
                 </h3>
                 <p className="mt-3 font-serif italic text-ivory/60 text-sm sm:text-base">
-                  We're easy to reach — right on SH27, Wandse.
+                  Royal Tripura Vasini — Agartala, Tripura.
                 </p>
 
                 <div className="mt-8 sm:mt-10 space-y-5 sm:space-y-6">
                   <Info icon={MapPin} title="Address">
-                    PQG7+F5V, SH27<br />Wandse Proper, Karnataka 576233
+                    Royal Tripura Vasini Palace<br />Agartala, Tripura 799001, India
                   </Info>
                   <Info icon={Phone} title="Telephone">+91 98000 00000</Info>
-                  <Info icon={Mail} title="Correspondence">hello@sakalahall.in</Info>
+                  <Info icon={Mail} title="Correspondence">hello@royaltripuravasini.in</Info>
                   <Info icon={Clock} title="Hours">Open daily · 9:00 AM – 9:00 PM</Info>
                 </div>
 
                 {/* Directions CTA */}
                 <a
-                  href="https://maps.google.com/?q=Wandse+Karnataka+576233"
+                  href="https://maps.google.com/?q=Agartala+Tripura+799001"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-10 inline-flex items-center gap-3 border border-gold/40 text-gold font-mark text-[10px] uppercase tracking-[0.35em] px-5 py-3 hover:bg-gold hover:text-noir transition-all duration-500"
@@ -124,8 +129,8 @@ export function Contact() {
 
           {/* Iframe */}
           <iframe
-            title="Sakala Convention Hall location"
-            src="https://www.google.com/maps?q=13.3524,74.7311&z=15&output=embed"
+            title="Royal Tripura Vasini location"
+            src="https://www.google.com/maps?q=23.8315,91.2868&z=15&output=embed"
             className="absolute inset-0 w-full h-full border-0 grayscale-[0.3] contrast-[1.05] saturate-[0.85]"
             loading="lazy"
             allowFullScreen
@@ -154,8 +159,8 @@ export function Contact() {
               </div>
 
               <div>
-                <div className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] text-gold/80">Sakala Convention Hall</div>
-                <div className="font-serif italic text-ivory/75 text-xs sm:text-sm mt-0.5">Wandse, Karnataka 576233</div>
+                <div className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] text-gold/80">Royal Tripura Vasini</div>
+                <div className="font-serif italic text-ivory/75 text-xs sm:text-sm mt-0.5">Agartala, Tripura 799001</div>
               </div>
 
               {/* Gold accent line left */}

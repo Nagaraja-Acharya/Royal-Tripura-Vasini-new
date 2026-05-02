@@ -1,12 +1,12 @@
-import aboutImg from "@/SakalaHallPhotos/04.webp";
-import detailImg from "@/SakalaHallPhotos/05.webp";
+import aboutImg from "@/photos/04.webp";
+import detailImg from "@/photos/05.webp";
 
 const milestones = [
-  { year: "2009", event: "Founded", detail: "Sakala Convention Hall opens its doors in Wandse, Karnataka." },
-  { year: "2012", event: "Expansion", detail: "Hall capacity doubled to 500 guests with a new wing and stage." },
-  { year: "2016", event: "Renovation", detail: "Full interior redesign — chandeliers, flooring, and bridal suite added." },
-  { year: "2020", event: "Recognition", detail: "Awarded Best Convention Hall in Coastal Karnataka by Event India." },
-  { year: "2024", event: "1200+ Events", detail: "Over twelve hundred celebrations curated across fifteen years." },
+  { year: "2010", event: "Founded", detail: "Royal Tripura Vasini opens its palace gates as the region's grandest event destination." },
+  { year: "2013", event: "Expansion", detail: "Main hall capacity expanded to 3,000 guests with a new royal wing and stage." },
+  { year: "2017", event: "Renovation", detail: "Full palace-style redesign — chandeliers, marble flooring, and 31 luxury suites added." },
+  { year: "2021", event: "Recognition", detail: "Awarded Best Grand Event Venue in Northeast India by Luxury Events India." },
+  { year: "2025", event: "2,000+ Events", detail: "Over two thousand royal celebrations curated across fifteen magnificent years." },
 ];
 
 export function About() {
@@ -25,7 +25,7 @@ export function About() {
                 <div className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 h-16 w-16 sm:h-24 sm:w-24 border-r border-b border-gold/60 z-10" />
                 <img
                   src={aboutImg}
-                  alt="Sakala Convention Hall interior with chandeliers"
+                  alt="Royal Tripura Vasini palace hall interior"
                   width={1280}
                   height={1280}
                   loading="lazy"
@@ -35,7 +35,7 @@ export function About() {
 
               {/* Floating secondary image */}
               <div className="hidden lg:block absolute -bottom-16 -right-10 w-56 h-72 shadow-luxe ring-gold-inset overflow-hidden">
-                <img src={detailImg} alt="Hall detail" loading="lazy" className="h-full w-full object-cover" />
+                <img src={detailImg} alt="Palace hall detail" loading="lazy" className="h-full w-full object-cover" />
               </div>
 
               {/* Years badge */}
@@ -51,7 +51,7 @@ export function About() {
             <div className="lg:col-span-5 reveal" style={{ ["--i" as never]: 1 }}>
               <div className="flex items-center gap-3 sm:gap-4 text-maroon">
                 <span className="h-px w-10 sm:w-12 bg-maroon/40" />
-                <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] sm:tracking-[0.5em]">The House of Sakala</span>
+                <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] sm:tracking-[0.5em]">Royal Tripura Vasini</span>
               </div>
 
               <h2 className="mt-6 sm:mt-8 display-xl text-charcoal text-4xl sm:text-5xl lg:text-7xl">
@@ -61,26 +61,22 @@ export function About() {
 
               <div className="mt-8 sm:mt-10 space-y-5 sm:space-y-6 text-charcoal/75 leading-[1.85] text-base sm:text-[17px] font-serif">
                 <p className="text-lg sm:text-xl">
-                  Nestled within the verdant heart of Wandse, Karnataka — Sakala Convention Hall is a
-                  sanctuary where age-old Indian artistry meets the quiet confidence of modern luxury.
+                  Nestled in the heart of Tripura — Royal Tripura Vasini is a palace-inspired sanctuary where ancient Indian artistry meets the quiet confidence of modern luxury.
                 </p>
                 <p className="text-charcoal/65 text-sm sm:text-base font-sans leading-[1.9]">
-                  Our halls have welcomed unions, milestones and gatherings of every scale, each one shaped
-                  with the same disciplined elegance. Every chandelier, every drape, every footstep
-                  across our floors is composed to honour the singular gravity of your occasion.
+                  Our halls have welcomed unions, milestones and gatherings of every scale, each one shaped with the same disciplined elegance. Every chandelier, every drape, every footstep across our marble floors is composed to honour the singular gravity of your occasion.
                 </p>
                 <p className="text-charcoal/65 text-sm sm:text-base font-sans leading-[1.9]">
-                  Founded in 2009 by the Shetty family, Sakala was born from a simple belief — that every
-                  family deserves a stage worthy of their most cherished moments. That belief has never wavered.
+                  Founded with a simple belief — that every family deserves a stage worthy of their most cherished moments. That belief has never wavered.
                 </p>
               </div>
 
               <div className="mt-10 sm:mt-12 grid grid-cols-2 gap-x-6 sm:gap-x-8 gap-y-5 sm:gap-y-6">
                 {[
-                  { k: "500+", v: "Guest Capacity" },
-                  { k: "12,000", v: "Sq Ft Hall" },
-                  { k: "150+", v: "Vehicle Parking" },
-                  { k: "24/7", v: "Power Backup" },
+                  { k: "7,000", v: "Main Hall Seating" },
+                  { k: "10,000", v: "Open Ground Capacity" },
+                  { k: "3,000", v: "Car Parking" },
+                  { k: "31", v: "Luxury Rooms" },
                 ].map((s) => (
                   <div key={s.v} className="border-l border-gold/40 pl-4 sm:pl-5">
                     <div className="font-display text-2xl sm:text-3xl text-maroon">{s.k}</div>

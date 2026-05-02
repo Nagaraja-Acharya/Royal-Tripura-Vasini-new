@@ -4,32 +4,32 @@ import { Link } from "@tanstack/react-router";
 
 const faqs = [
   {
-    q: "What is the maximum guest capacity at Sakala Convention Hall?",
-    a: "Sakala Convention Hall can comfortably accommodate up to 500 guests in a seated banquet arrangement. For cocktail-style or standing receptions, the hall can host up to 650 guests. Our team will advise the optimal layout based on your event type.",
+    q: "What is the maximum guest capacity at Royal Tripura Vasini?",
+    a: "Royal Tripura Vasini can accommodate up to 7,000 guests in the main hall in a seated arrangement. Our open grounds can host up to 10,000 guests for large-scale events. The lawns offer an additional 1,000-seat capacity for intimate outdoor gatherings.",
   },
   {
-    q: "How far in advance should I book the hall?",
-    a: "We recommend booking at least 6–12 months in advance for wedding seasons (October–February and April–June). For other occasions, 3–4 months is generally sufficient. However, we do accommodate last-minute bookings subject to availability.",
+    q: "How far in advance should I book the venue?",
+    a: "We recommend booking at least 6–12 months in advance for wedding seasons (October–February and April–June). For corporate events and cultural programs, 3–4 months is generally sufficient. However, we do accommodate last-minute bookings subject to availability.",
   },
   {
-    q: "Is catering provided in-house or can I bring my own caterer?",
-    a: "We work with a curated network of premium catering partners who are familiar with our kitchen facilities and service standards. You are also welcome to bring your own approved caterer — our team will coordinate access and logistics seamlessly.",
+    q: "What catering options are available?",
+    a: "Royal Tripura Vasini features separate Veg and Non-Veg kitchens with premium culinary facilities. We work with a curated network of top catering partners, or you are welcome to bring your own approved caterer. Our team will coordinate access and logistics seamlessly.",
   },
   {
-    q: "What décor and stage arrangements are available?",
-    a: "Our in-house décor team offers everything from traditional floral mandaps and marigold drapes to contemporary minimalist setups. We collaborate with your vision and can also coordinate with your preferred decorator. The stage is fully customisable in size and configuration.",
+    q: "How many cars can be parked at the venue?",
+    a: "We offer ample parking for up to 3,000 vehicles within our premises — one of the largest parking capacities in the region. This ensures completely stress-free arrivals and departures for all your guests.",
   },
   {
-    q: "Is the hall air-conditioned throughout?",
-    a: "Yes. The entire hall — including the stage, seating area, foyer, and bridal suite — is fully air-conditioned with whisper-quiet climate control systems. We also maintain 24/7 power backup to ensure uninterrupted comfort.",
+    q: "Are luxury rooms available for guests and the bridal party?",
+    a: "Yes. Royal Tripura Vasini features 31 luxury rooms available for guests, the bridal party, and family members. These opulent suites are equipped with premium amenities and can be booked as part of your event package.",
   },
   {
-    q: "Is parking available for guests?",
-    a: "We offer dedicated parking for up to 150 vehicles within our premises. For larger gatherings, we coordinate with nearby overflow parking facilities. Valet service is available on request for premium packages.",
+    q: "Is the venue fully air-conditioned with power backup?",
+    a: "Yes. The entire venue — including the main hall, lawns, suites, and all common areas — is fully air-conditioned with whisper-quiet climate control. We maintain 24/7 power supply with complete backup systems to ensure uninterrupted comfort.",
   },
   {
-    q: "Can I visit the hall before confirming the booking?",
-    a: "Absolutely — and we encourage it. Schedule a complimentary site visit with our event director who will walk you through the hall, discuss your requirements, and help you visualise your celebration in the space.",
+    q: "What security arrangements are in place?",
+    a: "Royal Tripura Vasini maintains comprehensive CCTV surveillance across all premises along with professional security guards on duty around the clock. Your guests' safety and comfort is our highest priority.",
   },
   {
     q: "What is the booking and cancellation policy?",
@@ -61,7 +61,7 @@ export function FAQ() {
           </div>
           <div className="lg:pb-4">
             <p className="font-serif italic text-charcoal/65 text-lg sm:text-xl leading-relaxed">
-              We've answered the questions we hear most often. If yours isn't here, our team is always a call away.
+              We've answered the questions we hear most often. If yours isn't here, our royal concierge team is always a call away.
             </p>
             <a
               href="tel:+919800000000"

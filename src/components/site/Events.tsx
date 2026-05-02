@@ -1,16 +1,16 @@
 import { useState } from "react";
-import img01 from "@/SakalaHallPhotos/01.webp";
-import img04 from "@/SakalaHallPhotos/04.webp";
-import img05 from "@/SakalaHallPhotos/05.webp";
-import img06 from "@/SakalaHallPhotos/06.webp";
-import img07 from "@/SakalaHallPhotos/07.webp";
+import img01 from "@/photos/01.webp";
+import img04 from "@/photos/04.webp";
+import img05 from "@/photos/05.webp";
+import img06 from "@/photos/03.jpg";
+import img07 from "@/photos/02.jpg";
 
 const events = [
-  { num: "01", title: "Weddings", desc: "Sacred unions composed in resplendent grandeur — every ritual elevated to ceremony.", img: img01 },
+  { num: "01", title: "Weddings", desc: "Sacred unions composed in resplendent grandeur — every ritual elevated to royal ceremony.", img: img01 },
   { num: "02", title: "Receptions", desc: "Refined banquets of golden light, where conversation lingers long after the toast.", img: img04 },
-  { num: "03", title: "Engagements", desc: "Intimate beginnings staged with the softness of romance and the weight of meaning.", img: img05 },
-  { num: "04", title: "Birthday Soirées", desc: "Theatrical milestones — celebrations sculpted with the artistry of a couture house.", img: img06 },
-  { num: "05", title: "Cultural Programs", desc: "A sweeping stage for music, dance and the living arts of our heritage.", img: img07 },
+  { num: "03", title: "Corporate Events", desc: "Prestigious conferences and galas staged with the precision and elegance of a royal court.", img: img05 },
+  { num: "04", title: "Cultural Programs", desc: "A sweeping palace stage for music, dance and the living arts of our heritage.", img: img06 },
+  { num: "05", title: "Engagements", desc: "Intimate beginnings staged with the softness of romance and the weight of royal meaning.", img: img07 },
 ];
 
 export function Events() {
@@ -27,15 +27,15 @@ export function Events() {
           <div>
             <div className="flex items-center gap-3 sm:gap-4 text-gold/80">
               <span className="h-px w-10 sm:w-12 bg-gold/40" />
-              <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] sm:tracking-[0.5em]">Curated Occasions</span>
+              <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] sm:tracking-[0.5em]">Royal Occasions</span>
             </div>
             <h2 className="mt-6 sm:mt-8 display-xl text-ivory text-4xl sm:text-5xl lg:text-7xl max-w-2xl">
-              Every moment, <br/>
-              <span className="display-italic text-gradient-gold">magnified.</span>
+              Every Occasion,<br />
+              <span className="display-italic text-gradient-gold">Elevated.</span>
             </h2>
           </div>
           <p className="font-serif italic text-ivory/70 text-base sm:text-lg max-w-md">
-            Five signature experiences — each rendered with the same uncompromising care.
+            Five signature royal experiences — each rendered with uncompromising palace-level care.
           </p>
         </div>
 

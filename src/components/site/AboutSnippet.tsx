@@ -1,11 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import aboutImg from "@/SakalaHallPhotos/04.webp";
+import aboutImg from "@/photos/04.webp";
 
 const stats = [
-  { k: "500+", v: "Guest Capacity" },
-  { k: "15", v: "Years of Trust" },
-  { k: "1200+", v: "Events Curated" },
-  { k: "12K", v: "Sq Ft Hall" },
+  { k: "7,000", v: "Main Hall Seating" },
+  { k: "10,000", v: "Open Ground Capacity" },
+  { k: "3,000", v: "Car Parking" },
+  { k: "31", v: "Luxury Rooms" },
 ];
 
 export function AboutSnippet() {
@@ -23,14 +23,14 @@ export function AboutSnippet() {
             <div className="absolute -bottom-4 -right-4 h-14 w-14 sm:h-20 sm:w-20 border-r border-b border-gold/60 z-10" />
             <img
               src={aboutImg}
-              alt="Sakala Convention Hall interior"
+              alt="Royal Tripura Vasini palace entrance"
               loading="lazy"
               className="w-full h-[280px] sm:h-[380px] lg:h-[480px] object-cover shadow-luxe"
             />
             {/* Floating badge */}
             <div className="absolute -bottom-5 left-6 sm:left-10 bg-noir text-ivory px-6 py-4 shadow-luxe flex items-center gap-4">
-              <div className="font-display text-4xl text-gradient-gold leading-none">15</div>
-              <div className="text-[9px] uppercase tracking-[0.4em] text-gold/70 leading-relaxed">Years<br />of Trust</div>
+              <div className="font-display text-4xl text-gradient-gold leading-none">7K</div>
+              <div className="text-[9px] uppercase tracking-[0.4em] text-gold/70 leading-relaxed">Seating<br />Capacity</div>
             </div>
           </div>
 
@@ -38,20 +38,20 @@ export function AboutSnippet() {
           <div className="reveal" style={{ ["--i" as never]: 1 }}>
             <div className="flex items-center gap-3 text-maroon">
               <span className="h-px w-10 bg-maroon/40" />
-              <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.5em]">The House of Sakala</span>
+              <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.5em]">Royal Tripura Vasini</span>
             </div>
 
             <h2 className="mt-6 display-xl text-charcoal text-4xl sm:text-5xl lg:text-6xl">
-              A legacy woven<br />in{" "}
-              <span className="display-italic text-gradient-gold">grace.</span>
+              A Legacy of{" "}<br />
+              <span className="display-italic text-gradient-gold">Grand Celebrations.</span>
             </h2>
 
             <p className="mt-6 font-serif italic text-charcoal/70 text-lg sm:text-xl leading-relaxed">
-              Nestled in the heart of Wandse, Karnataka — Sakala Convention Hall is where age-old Indian artistry meets the quiet confidence of modern luxury.
+              A premier palace-inspired venue for weddings, receptions, and large-scale events — where every celebration is elevated to royal grandeur.
             </p>
 
             <p className="mt-4 font-sans text-charcoal/55 text-sm sm:text-base leading-[1.9]">
-              Founded in 2009, our halls have welcomed over twelve hundred celebrations — each shaped with the same disciplined elegance, every detail composed to honour the gravity of your occasion.
+              Royal Tripura Vasini stands as the region's most distinguished event destination — a sprawling palace-style complex offering unmatched capacity, luxury rooms, and world-class amenities, all under one majestic roof.
             </p>
 
             {/* Stats row */}
@@ -66,9 +66,9 @@ export function AboutSnippet() {
 
             <Link
               to="/about"
-              className="btn-gold mt-10 !text-maroon !border-maroon hover:!text-ivory inline-flex"
+              className="btn-gold mt-10 inline-flex"
             >
-              <span>Our Full Story</span>
+              <span>Discover Our Venue</span>
             </Link>
           </div>
 

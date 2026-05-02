@@ -10,6 +10,10 @@ const links = [
   { label: "Contact", to: "/contact" },
 ];
 
+const BRAND_INITIAL = "R";
+const BRAND_NAME = "ROYAL TRIPURA VASINI";
+const BRAND_SUB = "Palace · Grand Event Venue";
+
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
@@ -38,11 +42,11 @@ export function Navbar() {
         <Link to="/" className="flex items-center gap-3 sm:gap-4 group">
           <div className="relative h-10 w-10 sm:h-12 sm:w-12">
             <div className="absolute inset-0 border border-gold/50 rotate-45 group-hover:rotate-[135deg] transition-transform duration-700" />
-            <div className="absolute inset-0 grid place-items-center font-mark text-gold text-base sm:text-lg">S</div>
+            <div className="absolute inset-0 grid place-items-center font-mark text-gold text-base sm:text-lg">{BRAND_INITIAL}</div>
           </div>
           <div className="leading-none">
-            <div className="font-mark text-ivory text-[13px] sm:text-[15px] tracking-[0.35em]">SAKALA</div>
-            <div className="text-[8px] sm:text-[9px] uppercase tracking-[0.4em] sm:tracking-[0.45em] text-gold/70 mt-1 sm:mt-1.5">Convention Hall</div>
+            <div className="font-mark text-ivory text-[11px] sm:text-[13px] tracking-[0.25em]">{BRAND_NAME}</div>
+            <div className="text-[8px] sm:text-[9px] uppercase tracking-[0.4em] sm:tracking-[0.45em] text-gold/70 mt-1 sm:mt-1.5">{BRAND_SUB}</div>
           </div>
         </Link>
 
@@ -60,8 +64,8 @@ export function Navbar() {
           ))}
         </ul>
 
-        <Link to="/contact" className="hidden lg:inline-flex btn-gold !py-3 !px-7">
-          <span>Reserve</span>
+        <Link to={isHome ? "/#contact" : "/contact"} className="hidden lg:inline-flex btn-gold !py-3 !px-7">
+          <span>Book Your Date</span>
         </Link>
 
         <button
@@ -88,7 +92,7 @@ export function Navbar() {
               </li>
             ))}
             <Link to="/contact" onClick={() => setOpen(false)} className="btn-gold mt-2 w-full text-center">
-              <span>Reserve</span>
+              <span>Book Your Date</span>
             </Link>
           </ul>
         </div>

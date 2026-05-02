@@ -3,38 +3,38 @@ import { ChevronLeft, ChevronRight, Star } from "lucide-react";
 
 const reviews = [
   {
-    name: "Priya & Arjun Shetty",
+    name: "Priya & Arjun Sharma",
     role: "Wedding · Spring 2025",
     initials: "PS",
-    text: "Sakala turned our wedding into a royal affair. The hall was breathtaking, the staff impeccable, and every guest spoke of the elegance. Truly the finest venue in the region.",
+    text: "Royal Tripura Vasini turned our wedding into a true palace affair. The hall was breathtaking, the staff impeccable, and every guest spoke of the grandeur. Truly the finest venue in the region.",
     rating: 5,
   },
   {
-    name: "Ramesh Kamath",
+    name: "Ramesh Nair",
     role: "Reception Host · 2024",
-    initials: "RK",
-    text: "Spotlessly composed, generously spaced, and brilliantly lit. The stage exceeded every expectation — we were treated like family throughout the entire planning.",
+    initials: "RN",
+    text: "Spotlessly composed, generously spaced, and brilliantly lit. The stage exceeded every expectation — we were treated like royalty throughout the entire planning process.",
     rating: 5,
   },
   {
-    name: "Suma Hegde",
+    name: "Suma Pillai",
     role: "Cultural Program · 2024",
-    initials: "SH",
-    text: "We hosted a four-hundred-guest evening here. The acoustics, the lighting, the ambience — world-class. Sakala raised the standard for what a venue can be.",
+    initials: "SP",
+    text: "We hosted a four-thousand-guest evening here. The acoustics, the lighting, the palace ambience — world-class. Royal Tripura Vasini raised the standard for what a venue can be.",
     rating: 5,
   },
   {
-    name: "Deepak & Nandini Rao",
+    name: "Deepak & Nandini Menon",
     role: "Engagement Ceremony · 2024",
-    initials: "DR",
-    text: "From the first site visit to the last goodbye, the Sakala team was extraordinary. The hall felt intimate yet grand — exactly what we dreamed of for our engagement.",
+    initials: "DM",
+    text: "From the first site visit to the last goodbye, the team was extraordinary. The hall felt intimate yet palatial — exactly what we dreamed of for our engagement.",
     rating: 5,
   },
   {
-    name: "Kavitha Bhat",
-    role: "Birthday Celebration · 2025",
-    initials: "KB",
-    text: "I hosted my mother's 60th birthday here and it was nothing short of magical. The décor team went above and beyond. Our guests are still talking about it months later.",
+    name: "Kavitha Krishnan",
+    role: "Corporate Gala · 2025",
+    initials: "KK",
+    text: "We hosted our annual corporate gala here and it was nothing short of magical. The royal setting elevated our brand image. Our clients are still talking about it months later.",
     rating: 5,
   },
 ];
@@ -162,7 +162,7 @@ export function Testimonials() {
             <div className="w-px h-10 bg-gold/20" />
             <div>
               <div className="font-mark text-[10px] uppercase tracking-[0.4em] text-gold/80">Google Rating</div>
-              <div className="font-serif italic text-ivory/55 text-sm mt-1">Based on 200+ reviews</div>
+              <div className="font-serif italic text-ivory/55 text-sm mt-1">Based on 500+ reviews</div>
             </div>
           </div>
         </div>
