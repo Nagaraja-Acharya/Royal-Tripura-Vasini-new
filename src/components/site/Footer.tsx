@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import logoImg from "@/photos/ROYAL Tripuravasini logo pdf-07.webp";
 
 export function Footer() {
   return (
@@ -15,7 +16,11 @@ export function Footer() {
             <div className="flex items-center gap-3 sm:gap-4">
               <div className="relative h-10 w-10 sm:h-12 sm:w-12 shrink-0">
                 <div className="absolute inset-0 border border-gold/50 rotate-45" />
-                <div className="absolute inset-0 grid place-items-center font-mark text-gold text-base sm:text-lg">R</div>
+                <img
+                  src={logoImg}
+                  alt="Royal Tripuravasini logo"
+                  className="relative h-full w-full object-contain"
+                />
               </div>
               <div className="leading-none">
                 <div className="font-mark text-ivory text-[11px] sm:text-[13px] tracking-[0.25em]">ROYAL TRIPURA VASINI</div>
@@ -51,10 +56,10 @@ export function Footer() {
           <div className="md:col-span-4">
             <h4 className="font-mark text-[10px] uppercase tracking-[0.4em] text-gold mb-5 sm:mb-6">Visit</h4>
             <address className="not-italic text-[14px] sm:text-[15px] text-ivory/75 font-serif leading-relaxed space-y-2">
-              <div>Royal Tripura Vasini Palace</div>
-              <div>Agartala, Tripura, India</div>
+              <div>Bellary Rd, Armane Nagar 2</div>
+              <div>Jayamahal, Bengaluru, Karnataka 560080</div>
               <div className="pt-3 text-gold/85">+91 98000 00000</div>
-              <div className="text-ivory/65">hello@royaltripuravasini.in</div>
+              <div className="text-ivory/65">royaltripuravasini@gmail.com</div>
             </address>
           </div>
         </div>

@@ -1,16 +1,20 @@
 import { useState } from "react";
-import img01 from "@/photos/01.webp";
-import img04 from "@/photos/04.webp";
-import img05 from "@/photos/05.webp";
-import img06 from "@/photos/03.jpg";
-import img07 from "@/photos/02.jpg";
+import imgWeddings from "@/photos/Wedding.jpg.webp";
+import imgReceptions from "@/photos/Receprion.jpg.webp";
+import imgCorporate from "@/photos/Corporate.jpg.webp";
+import imgCultural from "@/photos/Cultural.jpg.webp";
+import imgEngagements from "@/photos/Engagement.jpg.webp";
+import imgConcerts from "@/photos/Concerts.jpg.webp";
+import imgExhibition from "@/photos/Exhibition.jpg.webp";
 
 const events = [
-  { num: "01", title: "Weddings", desc: "Sacred unions composed in resplendent grandeur — every ritual elevated to royal ceremony.", img: img01 },
-  { num: "02", title: "Receptions", desc: "Refined banquets of golden light, where conversation lingers long after the toast.", img: img04 },
-  { num: "03", title: "Corporate Events", desc: "Prestigious conferences and galas staged with the precision and elegance of a royal court.", img: img05 },
-  { num: "04", title: "Cultural Programs", desc: "A sweeping palace stage for music, dance and the living arts of our heritage.", img: img06 },
-  { num: "05", title: "Engagements", desc: "Intimate beginnings staged with the softness of romance and the weight of royal meaning.", img: img07 },
+  { num: "01", title: "Weddings", desc: "Sacred unions composed in resplendent grandeur — every ritual elevated to royal ceremony.", img: imgWeddings },
+  { num: "02", title: "Receptions", desc: "Refined banquets of golden light, where conversation lingers long after the toast.", img: imgReceptions },
+  { num: "03", title: "Corporate Events", desc: "Prestigious conferences and galas staged with the precision and elegance of a royal court.", img: imgCorporate },
+  { num: "04", title: "Cultural Programs", desc: "A sweeping palace stage for music, dance and the living arts of our heritage.", img: imgCultural },
+  { num: "05", title: "Engagements", desc: "Intimate beginnings staged with the softness of romance and the weight of royal meaning.", img: imgEngagements },
+  { num: "06", title: "Concerts", desc: "Magnificent performances set against a palace backdrop, where every note feels like a royal celebration.", img: imgConcerts },
+  { num: "07", title: "Exhibition", desc: "Curated showcases of art, culture and design presented with the refinement of a royal gallery.", img: imgExhibition },
 ];
 
 export function Events() {
@@ -35,7 +39,7 @@ export function Events() {
             </h2>
           </div>
           <p className="font-serif italic text-ivory/70 text-base sm:text-lg max-w-md">
-            Five signature royal experiences — each rendered with uncompromising palace-level care.
+            Seven signature royal experiences — each rendered with uncompromising palace-level care.
           </p>
         </div>
 

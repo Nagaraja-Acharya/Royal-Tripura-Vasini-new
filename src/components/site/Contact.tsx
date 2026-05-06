@@ -90,21 +90,21 @@ export function Contact() {
                   Find your way <span className="display-italic text-gradient-gold">to us.</span>
                 </h3>
                 <p className="mt-3 font-serif italic text-ivory/60 text-sm sm:text-base">
-                  Royal Tripura Vasini — Agartala, Tripura.
+                  Royal Tripura Vasini — Bellary Rd, Armane Nagar 2.
                 </p>
 
                 <div className="mt-8 sm:mt-10 space-y-5 sm:space-y-6">
                   <Info icon={MapPin} title="Address">
-                    Royal Tripura Vasini Palace<br />Agartala, Tripura 799001, India
+                    Bellary Rd, Armane Nagar 2<br />Jayamahal, Bengaluru, Karnataka 560080
                   </Info>
                   <Info icon={Phone} title="Telephone">+91 98000 00000</Info>
-                  <Info icon={Mail} title="Correspondence">hello@royaltripuravasini.in</Info>
+                  <Info icon={Mail} title="Correspondence">royaltripuravasini@gmail.com</Info>
                   <Info icon={Clock} title="Hours">Open daily · 9:00 AM – 9:00 PM</Info>
                 </div>
 
                 {/* Directions CTA */}
                 <a
-                  href="https://maps.google.com/?q=Agartala+Tripura+799001"
+                  href="https://www.google.com/maps/place/13.010962188285522,77.58469480859354"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-10 inline-flex items-center gap-3 border border-gold/40 text-gold font-mark text-[10px] uppercase tracking-[0.35em] px-5 py-3 hover:bg-gold hover:text-noir transition-all duration-500"
@@ -129,8 +129,8 @@ export function Contact() {
 
           {/* Iframe */}
           <iframe
-            title="Royal Tripura Vasini location"
-            src="https://www.google.com/maps?q=23.8315,91.2868&z=15&output=embed"
+            title="Royal Tripura Vasini Bengaluru location"
+            src="https://www.google.com/maps?q=13.010962188285522,77.58469480859354&z=17&ll=13.010962188285522,77.58469480859354&output=embed"
             className="absolute inset-0 w-full h-full border-0 grayscale-[0.3] contrast-[1.05] saturate-[0.85]"
             loading="lazy"
             allowFullScreen
@@ -160,7 +160,7 @@ export function Contact() {
 
               <div>
                 <div className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] text-gold/80">Royal Tripura Vasini</div>
-                <div className="font-serif italic text-ivory/75 text-xs sm:text-sm mt-0.5">Agartala, Tripura 799001</div>
+                <div className="font-serif italic text-ivory/75 text-xs sm:text-sm mt-0.5">Bellary Rd, Armane Nagar 2, Bengaluru 560080</div>
               </div>
 
               {/* Gold accent line left */}
