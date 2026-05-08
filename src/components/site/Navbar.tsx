@@ -48,10 +48,7 @@ export function Navbar() {
               className="h-full w-auto object-contain"
             />
           </div>
-          <div className="leading-none hidden sm:block">
-            <div className="font-mark text-ivory text-[11px] sm:text-[13px] tracking-[0.25em]">{BRAND_NAME}</div>
-            <div className="text-[8px] sm:text-[9px] uppercase tracking-[0.4em] sm:tracking-[0.45em] text-gold/70 mt-1 sm:mt-1.5">{BRAND_SUB}</div>
-          </div>
+
         </Link>
 
         <div className="hidden lg:flex items-center gap-10 xl:gap-12">

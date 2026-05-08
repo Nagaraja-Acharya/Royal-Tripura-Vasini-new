@@ -58,7 +58,7 @@ export function Footer() {
             <address className="not-italic text-[14px] sm:text-[15px] text-ivory/75 font-serif leading-relaxed space-y-2">
               <div>Bellary Rd, Armane Nagar 2</div>
               <div>Jayamahal, Bengaluru, Karnataka 560080</div>
-              <div className="pt-3 text-gold/85">+91 98000 00000</div>
+              <div className="pt-3 text-gold/85">+91 90555 65565</div>
               <div className="text-ivory/65">royaltripuravasini@gmail.com</div>
             </address>
           </div>

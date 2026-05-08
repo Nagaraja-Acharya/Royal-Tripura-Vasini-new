@@ -97,7 +97,7 @@ export function Contact() {
                   <Info icon={MapPin} title="Address">
                     Bellary Rd, Armane Nagar 2<br />Jayamahal, Bengaluru, Karnataka 560080
                   </Info>
-                  <Info icon={Phone} title="Telephone">+91 98000 00000</Info>
+                  <Info icon={Phone} title="Telephone">+91 90555 65565</Info>
                   <Info icon={Mail} title="Correspondence">royaltripuravasini@gmail.com</Info>
                   <Info icon={Clock} title="Hours">Open daily · 9:00 AM – 9:00 PM</Info>
                 </div>
