@@ -35,7 +35,7 @@ export function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-700 ${
         scrolled || !isHome
-          ? "bg-noir/95 backdrop-blur-xl border-b border-gold/15 py-3"
+          ? "bg-white/95 backdrop-blur-xl border-b border-[#C8A45D]/15 py-3 shadow-sm"
           : "bg-transparent py-5"
       }`}
     >
@@ -56,7 +56,7 @@ export function Navbar() {
             <Link
               key={l.label}
               to={l.to}
-              className="font-mark text-[11px] uppercase tracking-[0.35em] text-ivory/85 hover:text-gold transition-colors duration-500 relative group"
+              className="font-mark text-[11px] uppercase tracking-[0.35em] text-[#3A312A]/85 hover:text-[#C8A45D] transition-colors duration-500 relative group"
             >
               {l.label}
               <span className="absolute -bottom-2 left-0 h-px w-0 bg-gold transition-all duration-500 group-hover:w-full" />
@@ -73,24 +73,24 @@ export function Navbar() {
         <button
           aria-label="Toggle menu"
           onClick={() => setOpen(!open)}
-          className="lg:hidden text-ivory p-2 rounded-md border border-gold/20 bg-noir/80 hover:border-gold/40 transition-colors duration-300"
+          className="lg:hidden text-[#3A312A] p-2 rounded-md border border-[#C8A45D]/25 bg-white/80 hover:border-[#C8A45D]/40 transition-colors duration-300"
         >
           {open ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
         </button>
       </nav>
 
       {open && (
-        <div className="lg:hidden bg-noir/98 backdrop-blur-xl border-t border-gold/15">
+        <div className="lg:hidden bg-white/98 backdrop-blur-xl border-t border-[#C8A45D]/15">
           <div className="mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-12 py-6">
             <div className="flex items-center justify-between gap-4 mb-6">
               <Link to="/" className="flex items-center gap-3">
                 <img src={logoImg} alt="Royal Tripuravasini logo" className="h-10 w-auto object-contain" />
-                <span className="font-mark text-sm uppercase tracking-[0.35em] text-ivory">Menu</span>
+                <span className="font-mark text-sm uppercase tracking-[0.35em] text-[#3A312A]">Menu</span>
               </Link>
               <button
                 aria-label="Close menu"
                 onClick={() => setOpen(false)}
-                className="text-ivory p-2 rounded-md border border-gold/20 hover:border-gold/40 transition-colors duration-300"
+                className="text-[#3A312A] p-2 rounded-md border border-[#C8A45D]/25 hover:border-[#C8A45D]/50 transition-colors duration-300"
               >
                 <X className="h-6 w-6" />
               </button>
@@ -101,7 +101,7 @@ export function Navbar() {
                   <Link
                     to={l.to}
                     onClick={() => setOpen(false)}
-                    className="block w-full rounded-[0.85rem] border border-gold/20 bg-noir/90 px-4 py-3 text-ivory/90 text-sm font-mark uppercase tracking-[0.35em] hover:bg-gold/10 transition-colors duration-300"
+                    className="block w-full rounded-[0.85rem] border border-[#C8A45D]/20 bg-white/90 px-4 py-3 text-[#3A312A]/90 text-sm font-mark uppercase tracking-[0.35em] hover:bg-gold/10 transition-colors duration-300"
                   >
                     {l.label}
                   </Link>
@@ -112,7 +112,7 @@ export function Navbar() {
               <Link
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="inline-flex w-full items-center justify-center rounded-[0.85rem] bg-gold px-4 py-3 text-sm font-mark uppercase tracking-[0.35em] text-noir shadow-lg shadow-gold/20 hover:bg-gold/95 transition-all duration-300"
+                className="inline-flex w-full items-center justify-center rounded-[0.85rem] bg-[#C8A45D] px-4 py-3 text-sm font-mark uppercase tracking-[0.35em] text-white shadow-lg shadow-[#C8A45D]/20 hover:bg-[#B8863B] transition-all duration-300"
               >
                 Book Your Date
               </Link>

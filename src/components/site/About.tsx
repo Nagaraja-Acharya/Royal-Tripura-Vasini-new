@@ -39,7 +39,7 @@ export function About() {
               </div>
 
               {/* Years badge */}
-              <div className="absolute -top-8 right-2 sm:-top-10 sm:right-4 lg:right-32 bg-noir text-ivory h-24 w-24 sm:h-32 sm:w-32 grid place-items-center text-center shadow-luxe">
+              <div className="absolute -top-8 right-2 sm:-top-10 sm:right-4 lg:right-32 bg-[#F5E8D3] text-[#2B2B2B] h-24 w-24 sm:h-32 sm:w-32 grid place-items-center text-center shadow-luxe">
                 <div>
                   <div className="font-display text-4xl sm:text-5xl text-gradient-gold leading-none">15</div>
                   <div className="text-[8px] sm:text-[9px] uppercase tracking-[0.4em] text-gold/70 mt-1 sm:mt-2">Years<br />of Trust</div>
@@ -85,7 +85,7 @@ export function About() {
                 ))}
               </div>
 
-              <a href="#contact" className="btn-gold mt-10 sm:mt-12 !text-maroon !border-maroon hover:!text-ivory inline-flex">
+              <a href="#contact" className="btn-gold mt-10 sm:mt-12 !text-[#C8A45D] !border-[#C8A45D] hover:!text-white inline-flex">
                 <span>Plan a Visit</span>
               </a>
             </div>
@@ -94,7 +94,7 @@ export function About() {
       </div>
 
       {/* ── Our Story Timeline ── */}
-      <div className="bg-noir py-16 sm:py-20 relative overflow-hidden">
+      <div className="bg-[#F5E8D3] py-16 sm:py-20 relative overflow-hidden">
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/40 to-transparent" />
         <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-gold/40 to-transparent" />
 
@@ -118,7 +118,7 @@ export function About() {
                   </div>
                   <div className="font-display text-3xl sm:text-4xl text-gradient-gold leading-none">{m.year}</div>
                   <div className="mt-2 font-mark text-[10px] uppercase tracking-[0.35em] text-gold/70">{m.event}</div>
-                  <p className="mt-3 font-serif text-ivory/55 text-xs sm:text-sm leading-relaxed pr-4">{m.detail}</p>
+                  <p className="mt-3 font-serif text-[#3A312A]/55 text-xs sm:text-sm leading-relaxed pr-4">{m.detail}</p>
                 </div>
               ))}
             </div>

@@ -87,7 +87,7 @@ export function FAQ() {
                   {faq.q}
                 </span>
                 <div className={`shrink-0 mt-1 h-7 w-7 sm:h-8 sm:w-8 border grid place-items-center transition-all duration-500 ${
-                  open === i ? "border-maroon bg-maroon text-ivory" : "border-gold/40 text-gold group-hover:border-maroon group-hover:text-maroon"
+                  open === i ? "border-[#C8A45D] bg-[#C8A45D] text-white" : "border-gold/40 text-gold group-hover:border-[#C8A45D] group-hover:text-[#C8A45D]"
                 }`}>
                   {open === i
                     ? <Minus className="h-3 w-3 sm:h-3.5 sm:w-3.5" strokeWidth={2} />
@@ -110,7 +110,7 @@ export function FAQ() {
         {/* Bottom CTA */}
         <div className="mt-16 sm:mt-20 text-center reveal" style={{ ["--i" as never]: 2 }}>
           <p className="font-serif italic text-charcoal/55 text-base sm:text-lg mb-6">Still have questions?</p>
-          <Link to="/contact" className="btn-gold !text-maroon !border-maroon hover:!text-ivory inline-flex">
+          <Link to="/contact" className="btn-gold !text-[#C8A45D] !border-[#C8A45D] hover:!text-white inline-flex">
             <span>Get in Touch</span>
           </Link>
         </div>

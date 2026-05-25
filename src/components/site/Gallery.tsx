@@ -54,19 +54,19 @@ export function Gallery() {
       {/* Lightbox */}
       {active !== null && (
         <div
-          className="fixed inset-0 z-[100] grid place-items-center bg-noir/95 backdrop-blur-md p-4 sm:p-6 animate-float-up"
+          className="fixed inset-0 z-[100] grid place-items-center bg-[#2B2B2B]/90 backdrop-blur-md p-4 sm:p-6 animate-float-up"
           onClick={() => setActive(null)}
         >
           <button
             aria-label="Close"
-            className="absolute top-4 right-4 sm:top-6 sm:right-6 grid place-items-center h-10 w-10 sm:h-12 sm:w-12 border border-gold/60 text-gold hover:bg-gold hover:text-noir transition-colors"
+            className="absolute top-4 right-4 sm:top-6 sm:right-6 grid place-items-center h-10 w-10 sm:h-12 sm:w-12 border border-[#C8A45D]/60 text-[#C8A45D] hover:bg-[#C8A45D] hover:text-white transition-colors"
             onClick={() => setActive(null)}
           >
             <X className="h-4 w-4 sm:h-5 sm:w-5" />
           </button>
           <figure className="max-h-[90vh] max-w-[94vw]" onClick={(e) => e.stopPropagation()}>
             <img src={items[active].src} alt={items[active].alt} className="max-h-[80vh] max-w-[94vw] object-contain shadow-luxe" />
-            <figcaption className="mt-4 sm:mt-6 text-center font-display italic text-ivory/85 text-xl sm:text-2xl">
+            <figcaption className="mt-4 sm:mt-6 text-center font-display italic text-white/90 text-xl sm:text-2xl">
               {items[active].caption}
             </figcaption>
           </figure>
@@ -96,11 +96,11 @@ function Tile({
         loading="lazy"
         className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1.6s] ease-out group-hover:scale-110"
       />
-      <div className="absolute inset-0 bg-noir/0 group-hover:bg-noir/55 transition-colors duration-700" />
+      <div className="absolute inset-0 bg-black/0 group-hover:bg-black/45 transition-colors duration-700" />
       <div className="absolute inset-2 sm:inset-3 lg:inset-4 border border-gold/0 group-hover:border-gold/60 transition-all duration-700" />
       <div className="absolute inset-0 flex items-center justify-center">
         <div className="text-center transform translate-y-3 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700">
-          <span className="font-display italic text-2xl sm:text-3xl lg:text-4xl text-ivory">{item.caption}</span>
+          <span className="font-display italic text-2xl sm:text-3xl lg:text-4xl text-white">{item.caption}</span>
           <div className="mx-auto mt-2 sm:mt-3 h-px w-10 sm:w-12 bg-gold" />
           <span className="block mt-2 sm:mt-3 font-mark text-[9px] sm:text-[10px] tracking-[0.35em] text-gold/80">View</span>
         </div>

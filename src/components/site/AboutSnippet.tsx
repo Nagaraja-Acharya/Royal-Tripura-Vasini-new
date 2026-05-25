@@ -28,7 +28,7 @@ export function AboutSnippet() {
               className="w-full h-[280px] sm:h-[380px] lg:h-[480px] object-cover shadow-luxe"
             />
             {/* Floating badge */}
-            <div className="absolute -bottom-5 left-6 sm:left-10 bg-noir text-ivory px-6 py-4 shadow-luxe flex items-center gap-4">
+            <div className="absolute -bottom-5 left-6 sm:left-10 bg-[#F5E8D3] text-[#2B2B2B] px-6 py-4 shadow-luxe flex items-center gap-4">
               <div className="font-display text-4xl text-gradient-gold leading-none">7K</div>
               <div className="text-[9px] uppercase tracking-[0.4em] text-gold/70 leading-relaxed">Seating<br />Capacity</div>
             </div>

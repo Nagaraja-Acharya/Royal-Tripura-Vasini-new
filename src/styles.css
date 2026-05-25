@@ -78,67 +78,67 @@
 :root {
   --radius: 0.25rem;
 
-  /* Refined palette — deeper, richer, more contrast */
-  --noir: oklch(0.12 0.02 30);             /* near-black warm */
-  --maroon-deep: oklch(0.20 0.10 27);
-  --maroon: oklch(0.30 0.13 27);
-  --gold-deep: oklch(0.62 0.13 78);
-  --gold: oklch(0.78 0.13 85);             /* royal */
-  --gold-soft: oklch(0.88 0.08 85);
-  --bone: oklch(0.965 0.012 80);
-  --ivory: oklch(0.98 0.008 85);
-  --beige: oklch(0.91 0.022 78);
-  --charcoal: oklch(0.20 0.005 80);
+  /* ── Premium White + Gold palette ── */
+  --noir: #F8F5EF;                /* Warm ivory white (replaces near-black) */
+  --maroon-deep: #B8863B;         /* Deep antique gold (replaces dark maroon) */
+  --maroon: #C8A45D;              /* Metallic royal gold (replaces maroon) */
+  --gold-deep: #B8863B;           /* Deep antique gold */
+  --gold: #C8A45D;                /* Metallic royal gold */
+  --gold-soft: #D4B978;           /* Soft champagne gold */
+  --bone: #F8F5EF;                /* Warm ivory */
+  --ivory: #FCFBF8;              /* Soft pearl white */
+  --beige: #F5E8D3;              /* Light champagne */
+  --charcoal: #2B2B2B;           /* Rich charcoal for text */
 
   --background: var(--bone);
   --foreground: var(--charcoal);
-  --card: oklch(1 0 0);
+  --card: #FFFFFF;
   --card-foreground: var(--charcoal);
   --popover: var(--card);
   --popover-foreground: var(--charcoal);
   --primary: var(--maroon);
-  --primary-foreground: var(--ivory);
+  --primary-foreground: #FFFFFF;
   --secondary: var(--beige);
-  --secondary-foreground: var(--maroon-deep);
-  --muted: oklch(0.94 0.012 80);
-  --muted-foreground: oklch(0.42 0.01 80);
+  --secondary-foreground: #3A312A;
+  --muted: #F0EBE3;
+  --muted-foreground: #8A7F73;
   --accent: var(--gold);
-  --accent-foreground: var(--noir);
+  --accent-foreground: #2B2B2B;
   --destructive: oklch(0.55 0.22 27);
-  --destructive-foreground: var(--ivory);
-  --border: oklch(0.86 0.018 80);
-  --input: oklch(0.90 0.014 80);
+  --destructive-foreground: #FFFFFF;
+  --border: #E6DFD4;
+  --input: #EDE7DD;
   --ring: var(--gold);
 
-  /* Cinematic gradients */
+  /* ── Cinematic gradients — White + Gold ── */
   --gradient-hero: linear-gradient(
     180deg,
-    oklch(0.10 0.03 27 / 0.85) 0%,
-    oklch(0.10 0.03 27 / 0.25) 30%,
-    oklch(0.10 0.03 27 / 0.45) 65%,
-    oklch(0.08 0.02 27 / 0.95) 100%
+    rgba(0, 0, 0, 0.25) 0%,
+    rgba(0, 0, 0, 0.05) 30%,
+    rgba(0, 0, 0, 0.10) 65%,
+    rgba(0, 0, 0, 0.50) 100%
   );
-  --gradient-maroon: linear-gradient(135deg, var(--noir) 0%, var(--maroon-deep) 50%, var(--maroon) 100%);
-  --gradient-gold: linear-gradient(135deg, var(--gold-deep) 0%, var(--gold) 50%, var(--gold-soft) 100%);
-  --gradient-gold-line: linear-gradient(90deg, transparent, var(--gold) 50%, transparent);
-  --gradient-noir-fade: linear-gradient(180deg, var(--noir) 0%, var(--maroon-deep) 100%);
+  --gradient-maroon: linear-gradient(135deg, #C8A45D 0%, #B8863B 50%, #D4B978 100%);
+  --gradient-gold: linear-gradient(135deg, #B8863B 0%, #C8A45D 50%, #D4B978 100%);
+  --gradient-gold-line: linear-gradient(90deg, transparent, #C8A45D 50%, transparent);
+  --gradient-noir-fade: linear-gradient(180deg, #F8F5EF 0%, #F5E8D3 100%);
 
-  --shadow-luxe: 0 40px 100px -40px oklch(0.10 0.05 27 / 0.55);
-  --shadow-soft: 0 20px 60px -25px oklch(0.20 0.05 27 / 0.18);
-  --shadow-gold: 0 0 60px oklch(0.78 0.13 85 / 0.45);
-  --shadow-inset-gold: inset 0 0 0 1px oklch(0.78 0.13 85 / 0.4);
+  --shadow-luxe: 0 40px 100px -40px rgba(184, 134, 59, 0.18);
+  --shadow-soft: 0 20px 60px -25px rgba(200, 164, 93, 0.12);
+  --shadow-gold: 0 0 60px rgba(200, 164, 93, 0.20);
+  --shadow-inset-gold: inset 0 0 0 1px rgba(200, 164, 93, 0.30);
 
-  --grain-noir: oklch(0.12 0.02 30);
+  --grain-noir: #F8F5EF;
 }
 
 .dark {
-  --background: var(--noir);
-  --foreground: var(--ivory);
-  --card: oklch(0.18 0.04 27);
-  --card-foreground: var(--ivory);
+  --background: #2B2B2B;
+  --foreground: #FCFBF8;
+  --card: #3A312A;
+  --card-foreground: #FCFBF8;
   --primary: var(--gold);
-  --primary-foreground: var(--noir);
-  --border: oklch(1 0 0 / 0.10);
+  --primary-foreground: #2B2B2B;
+  --border: rgba(200, 164, 93, 0.15);
 }
 
 @layer base {
@@ -159,25 +159,25 @@
     letter-spacing: -0.01em;
     font-weight: 400;
   }
-  ::selection { background: var(--gold); color: var(--noir); }
+  ::selection { background: #C8A45D; color: #FFFFFF; }
 }
 
 @layer utilities {
   .font-display { font-family: var(--font-display); }
   .font-mark    { font-family: var(--font-mark); }
   .font-serif   { font-family: var(--font-serif); }
-  .text-gold    { color: var(--gold); }
-  .text-gold-deep { color: var(--gold-deep); }
+  .text-gold    { color: #C8A45D; }
+  .text-gold-deep { color: #B8863B; }
 
-  .bg-gradient-maroon { background-image: var(--gradient-maroon); }
+  .bg-gradient-maroon { background-image: linear-gradient(135deg, #C8A45D 0%, #B8863B 50%, #D4B978 100%); }
   .bg-gradient-gold { background-image: var(--gradient-gold); }
   .bg-gradient-hero { background-image: var(--gradient-hero); }
-  .bg-noir { background-color: var(--noir); }
-  .bg-maroon-deep { background-color: var(--maroon-deep); }
-  .bg-maroon { background-color: var(--maroon); }
-  .bg-bone { background-color: var(--bone); }
-  .bg-ivory { background-color: var(--ivory); }
-  .bg-beige { background-color: var(--beige); }
+  .bg-noir { background-color: #F8F5EF; }
+  .bg-maroon-deep { background-color: #B8863B; }
+  .bg-maroon { background-color: #C8A45D; }
+  .bg-bone { background-color: #F8F5EF; }
+  .bg-ivory { background-color: #FCFBF8; }
+  .bg-beige { background-color: #F5E8D3; }
 
   .shadow-luxe { box-shadow: var(--shadow-luxe); }
   .shadow-soft { box-shadow: var(--shadow-soft); }
@@ -216,18 +216,18 @@
     font-size: 0.625rem;
   }
 
-  /* Glass surfaces */
+  /* Glass surfaces — White + Gold */
   .glass-dark {
-    background: oklch(1 0 0 / 0.04);
+    background: rgba(255, 255, 255, 0.65);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
-    border: 1px solid oklch(0.78 0.13 85 / 0.18);
+    border: 1px solid rgba(200, 164, 93, 0.25);
   }
   .glass-light {
-    background: oklch(1 0 0 / 0.6);
+    background: rgba(255, 255, 255, 0.80);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
-    border: 1px solid oklch(0.78 0.13 85 / 0.25);
+    border: 1px solid rgba(200, 164, 93, 0.20);
   }
 
   /* Grain & paper textures (CSS only — premium subtle) */
@@ -238,21 +238,21 @@
   .grain::after {
     content: ""; position: absolute; inset: 0; pointer-events: none;
     background-image:
-      radial-gradient(oklch(1 0 0 / 0.03) 1px, transparent 1px),
-      radial-gradient(oklch(0 0 0 / 0.04) 1px, transparent 1px);
+      radial-gradient(rgba(200, 164, 93, 0.04) 1px, transparent 1px),
+      radial-gradient(rgba(200, 164, 93, 0.03) 1px, transparent 1px);
     background-size: 3px 3px, 5px 5px;
     background-position: 0 0, 1px 1px;
-    mix-blend-mode: overlay;
+    mix-blend-mode: multiply;
     opacity: 0.5;
     z-index: 1;
   }
 
-  /* Gold glow halo (hero) */
+  /* Gold glow halo (hero) — soft golden on white */
   .halo-gold {
     background: radial-gradient(
       ellipse at 50% 60%,
-      oklch(0.78 0.13 85 / 0.28) 0%,
-      oklch(0.78 0.13 85 / 0.10) 25%,
+      rgba(200, 164, 93, 0.20) 0%,
+      rgba(200, 164, 93, 0.08) 25%,
       transparent 60%
     );
   }
@@ -269,12 +269,12 @@
     font-weight: 300;
   }
 
-  /* Buttons */
+  /* Buttons — Gold gradient primary */
   .btn-gold {
     position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem;
     padding: 1.05rem 2.5rem;
-    border: 1px solid var(--gold);
-    color: var(--gold);
+    border: 1px solid #C8A45D;
+    color: #C8A45D;
     font-family: var(--font-mark);
     font-size: 0.7rem; letter-spacing: 0.35em; text-transform: uppercase;
     background: transparent; overflow: hidden;
@@ -288,22 +288,22 @@
     z-index: 0;
   }
   .btn-gold > * { position: relative; z-index: 1; }
-  .btn-gold:hover { color: var(--noir); }
+  .btn-gold:hover { color: #FFFFFF; }
   .btn-gold:hover::before { transform: translateY(0); }
 
   .btn-ghost-light {
     display: inline-flex; align-items: center; justify-content: center; gap: 0.75rem;
     padding: 1.05rem 2.5rem;
-    border: 1px solid oklch(1 0 0 / 0.4);
-    color: var(--ivory);
+    border: 1px solid rgba(200, 164, 93, 0.50);
+    color: #C8A45D;
     font-family: var(--font-mark);
     font-size: 0.7rem; letter-spacing: 0.35em; text-transform: uppercase;
     transition: all 0.5s ease;
   }
   .btn-ghost-light:hover {
-    border-color: var(--gold);
-    color: var(--gold);
-    background: oklch(1 0 0 / 0.03);
+    border-color: #C8A45D;
+    color: #FFFFFF;
+    background: #C8A45D;
   }
 
   /* Input — floating label */
@@ -315,9 +315,9 @@
   .field select {
     width: 100%;
     background: transparent;
-    border: 0; border-bottom: 1px solid var(--border);
+    border: 0; border-bottom: 1px solid #E6DFD4;
     padding: 1.5rem 0 0.75rem 0;
-    font-family: var(--font-sans); font-size: 0.95rem; color: var(--charcoal);
+    font-family: var(--font-sans); font-size: 0.95rem; color: #2B2B2B;
     transition: border-color 0.4s ease;
     outline: none;
   }
@@ -325,20 +325,20 @@
   .field label {
     position: absolute; left: 0; top: 1.25rem;
     font-family: var(--font-mark); font-size: 0.6rem; letter-spacing: 0.35em; text-transform: uppercase;
-    color: var(--muted-foreground);
+    color: #8A7F73;
     pointer-events: none;
     transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
   }
   .field input:focus,
   .field textarea:focus,
-  .field select:focus { border-color: var(--gold); }
+  .field select:focus { border-color: #C8A45D; box-shadow: 0 2px 8px rgba(200, 164, 93, 0.15); }
   .field input:focus + label,
   .field input:not(:placeholder-shown) + label,
   .field textarea:focus + label,
   .field textarea:not(:placeholder-shown) + label,
   .field select:focus + label,
   .field.has-value label {
-    top: 0; font-size: 0.55rem; color: var(--gold-deep);
+    top: 0; font-size: 0.55rem; color: #B8863B;
   }
 
   /* Animations */
@@ -369,8 +369,14 @@
   }
   .shimmer-line::after {
     content: ""; position: absolute; inset: 0;
-    background: linear-gradient(90deg, transparent, oklch(0.78 0.13 85 / 0.5), transparent);
+    background: linear-gradient(90deg, transparent, rgba(200, 164, 93, 0.35), transparent);
     animation: shimmer 4s linear infinite;
+  }
+
+  /* Gold particle shimmer effect */
+  @keyframes gold-particles {
+    0%, 100% { opacity: 0; transform: translateY(0) scale(0); }
+    50% { opacity: 1; transform: translateY(-20px) scale(1); }
   }
 
   /* Reveal on scroll */

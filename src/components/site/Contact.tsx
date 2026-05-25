@@ -75,21 +75,21 @@ export function Contact() {
                 </div>
               </div>
 
-              <button type="submit" className="btn-gold mt-10 sm:mt-12 !text-maroon !border-maroon hover:!text-ivory w-full sm:w-auto">
+              <button type="submit" className="btn-gold mt-10 sm:mt-12 !text-[#C8A45D] !border-[#C8A45D] hover:!text-white w-full sm:w-auto">
                 <span>{sent ? "Thank you ✦" : "Check Availability"}</span>
               </button>
             </form>
 
             {/* Contact info card */}
-            <div className="bg-gradient-maroon text-ivory p-8 sm:p-10 lg:p-12 shadow-luxe relative overflow-hidden reveal" style={{ ["--i" as never]: 1 }}>
-              <div className="absolute -top-20 -right-20 h-72 w-72 rounded-full bg-gold/10 blur-3xl pointer-events-none" />
-              <div className="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-noir/30 to-transparent pointer-events-none" />
+            <div className="bg-gradient-to-br from-[#F5E8D3] to-[#F8F5EF] text-[#2B2B2B] ring-1 ring-[#C8A45D]/20 p-8 sm:p-10 lg:p-12 shadow-luxe relative overflow-hidden reveal" style={{ ["--i" as never]: 1 }}>
+              <div className="absolute -top-20 -right-20 h-72 w-72 rounded-full bg-[#C8A45D]/8 blur-3xl pointer-events-none" />
+              <div className="absolute bottom-0 left-0 w-full h-1/2 bg-gradient-to-t from-[#F5E8D3]/30 to-transparent pointer-events-none" />
 
               <div className="relative">
-                <h3 className="font-display text-2xl sm:text-3xl text-ivory">
+                <h3 className="font-display text-2xl sm:text-3xl text-[#2B2B2B]">
                   Find your way <span className="display-italic text-gradient-gold">to us.</span>
                 </h3>
-                <p className="mt-3 font-serif italic text-ivory/60 text-sm sm:text-base">
+                <p className="mt-3 font-serif italic text-[#3A312A]/55 text-sm sm:text-base">
                   Royal Tripura Vasini — Bellary Rd, Armane Nagar 2.
                 </p>
 
@@ -107,7 +107,7 @@ export function Contact() {
                   href="https://www.google.com/maps/place/13.010962188285522,77.58469480859354"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-10 inline-flex items-center gap-3 border border-gold/40 text-gold font-mark text-[10px] uppercase tracking-[0.35em] px-5 py-3 hover:bg-gold hover:text-noir transition-all duration-500"
+                  className="mt-10 inline-flex items-center gap-3 border border-[#C8A45D]/40 text-[#C8A45D] font-mark text-[10px] uppercase tracking-[0.35em] px-5 py-3 hover:bg-[#C8A45D] hover:text-white transition-all duration-500"
                 >
                   <Navigation className="h-3.5 w-3.5" strokeWidth={1.5} />
                   Get Directions
@@ -137,9 +137,9 @@ export function Contact() {
           />
 
           {/* Dark vignette edges */}
-          <div className="absolute inset-0 pointer-events-none [background:radial-gradient(ellipse_at_center,transparent_40%,oklch(0.12_0.02_30/0.55)_100%)]" />
+          <div className="absolute inset-0 pointer-events-none [background:radial-gradient(ellipse_at_center,transparent_40%,rgba(200,164,93,0.15)_100%)]" />
           <div className="absolute inset-x-0 top-0 h-20 pointer-events-none bg-gradient-to-b from-bone to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 h-20 pointer-events-none bg-gradient-to-t from-noir/60 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-20 pointer-events-none bg-gradient-to-t from-[#F8F5EF]/50 to-transparent" />
 
           {/* Gold corner frames */}
           <div className="absolute top-6 left-6 h-10 w-10 sm:h-14 sm:w-14 border-l-2 border-t-2 border-gold/70 pointer-events-none z-10" />
@@ -149,7 +149,7 @@ export function Contact() {
 
           {/* Floating location card — centered */}
           <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 pointer-events-none">
-            <div className="relative bg-noir/90 backdrop-blur-md border border-gold/30 px-5 sm:px-8 py-4 sm:py-5 shadow-luxe flex items-center gap-4 sm:gap-5 whitespace-nowrap">
+            <div className="relative bg-white/90 backdrop-blur-md border border-[#C8A45D]/30 shadow-luxe px-5 sm:px-8 py-4 sm:py-5 shadow-luxe flex items-center gap-4 sm:gap-5 whitespace-nowrap">
               {/* Animated pulse pin */}
               <div className="relative shrink-0">
                 <div className="h-8 w-8 sm:h-10 sm:w-10 rounded-full bg-gold/20 flex items-center justify-center">
@@ -160,7 +160,7 @@ export function Contact() {
 
               <div>
                 <div className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em] text-gold/80">Royal Tripura Vasini</div>
-                <div className="font-serif italic text-ivory/75 text-xs sm:text-sm mt-0.5">Bellary Rd, Armane Nagar 2, Bengaluru 560080</div>
+                <div className="font-serif italic text-[#3A312A]/70 text-xs sm:text-sm mt-0.5">Bellary Rd, Armane Nagar 2, Bengaluru 560080</div>
               </div>
 
               {/* Gold accent line left */}
@@ -196,7 +196,7 @@ function Info({
       </div>
       <div>
         <div className="font-mark text-[10px] tracking-[0.35em] text-gold/80 uppercase">{title}</div>
-        <div className="mt-1.5 sm:mt-2 text-ivory/90 text-sm sm:text-[15px] leading-relaxed font-serif">{children}</div>
+        <div className="mt-1.5 sm:mt-2 text-[#3A312A]/90 text-sm sm:text-[15px] leading-relaxed font-serif">{children}</div>
       </div>
     </div>
   );

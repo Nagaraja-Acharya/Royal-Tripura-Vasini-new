@@ -3,10 +3,10 @@ import logoImg from "@/photos/ROYAL Tripuravasini logo pdf-07.webp";
 
 export function Footer() {
   return (
-    <footer className="relative bg-noir text-ivory pt-20 sm:pt-24 pb-10 overflow-hidden grain">
+    <footer className="relative bg-[#F5E8D3] text-[#2B2B2B] pt-20 sm:pt-24 pb-10 overflow-hidden grain">
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold to-transparent" />
 
-      <div className="absolute -bottom-20 left-1/2 -translate-x-1/2 font-display italic text-[12rem] sm:text-[16rem] lg:text-[24rem] leading-none text-gold/[0.04] select-none pointer-events-none whitespace-nowrap">
+      <div className="absolute -bottom-20 left-1/2 -translate-x-1/2 font-display italic text-[12rem] sm:text-[16rem] lg:text-[24rem] leading-none text-[#C8A45D]/[0.06] select-none pointer-events-none whitespace-nowrap">
         Royal
       </div>
 
@@ -23,11 +23,11 @@ export function Footer() {
                 />
               </div>
               <div className="leading-none">
-                <div className="font-mark text-ivory text-[11px] sm:text-[13px] tracking-[0.25em]">ROYAL TRIPURA VASINI</div>
+                <div className="font-mark text-[#2B2B2B] text-[11px] sm:text-[13px] tracking-[0.25em]">ROYAL TRIPURA VASINI</div>
                 <div className="text-[8px] sm:text-[9px] uppercase tracking-[0.4em] sm:tracking-[0.45em] text-gold/70 mt-1 sm:mt-1.5">Palace · Grand Event Venue</div>
               </div>
             </div>
-            <p className="mt-6 sm:mt-8 text-ivory/65 max-w-md font-serif italic text-base sm:text-lg leading-relaxed">
+            <p className="mt-6 sm:mt-8 text-[#3A312A]/65 max-w-md font-serif italic text-base sm:text-lg leading-relaxed">
               "Where every celebration is woven into a tapestry of grandeur, tradition, and timeless royal elegance."
             </p>
             <div className="mt-6 sm:mt-8 inline-flex items-center gap-3 text-gold/70">
@@ -38,7 +38,7 @@ export function Footer() {
 
           <div className="md:col-span-3">
             <h4 className="font-mark text-[10px] uppercase tracking-[0.4em] text-gold mb-5 sm:mb-6">Navigate</h4>
-            <ul className="space-y-3 sm:space-y-4 text-[14px] sm:text-[15px] text-ivory/75 font-serif">
+            <ul className="space-y-3 sm:space-y-4 text-[14px] sm:text-[15px] text-[#3A312A]/75 font-serif">
               {[
                 { label: "Home", to: "/" },
                 { label: "About", to: "/about" },
@@ -55,16 +55,16 @@ export function Footer() {
 
           <div className="md:col-span-4">
             <h4 className="font-mark text-[10px] uppercase tracking-[0.4em] text-gold mb-5 sm:mb-6">Visit</h4>
-            <address className="not-italic text-[14px] sm:text-[15px] text-ivory/75 font-serif leading-relaxed space-y-2">
+            <address className="not-italic text-[14px] sm:text-[15px] text-[#3A312A]/75 font-serif leading-relaxed space-y-2">
               <div>Bellary Rd, Armane Nagar 2</div>
               <div>Jayamahal, Bengaluru, Karnataka 560080</div>
               <div className="pt-3 text-gold/85">+91 90555 65565</div>
-              <div className="text-ivory/65">royaltripuravasini@gmail.com</div>
+              <div className="text-[#3A312A]/65">royaltripuravasini@gmail.com</div>
             </address>
           </div>
         </div>
 
-        <div className="mt-14 sm:mt-20 pt-8 border-t border-gold/15 flex flex-col sm:flex-row justify-between gap-3 text-[10px] sm:text-[11px] font-mark uppercase tracking-[0.3em] text-ivory/40">
+        <div className="mt-14 sm:mt-20 pt-8 border-t border-[#C8A45D]/25 flex flex-col sm:flex-row justify-between gap-3 text-[10px] sm:text-[11px] font-mark uppercase tracking-[0.3em] text-[#3A312A]/40">
           <span>© {new Date().getFullYear()} Royal Tripura Vasini</span>
           <span>
             Designed & Developed by{" "}
@@ -72,7 +72,7 @@ export function Footer() {
               href="https://www.dotdesigntech.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gold/60 hover:text-gold transition-colors duration-500"
+              className="text-[#C8A45D]/70 hover:text-[#B8863B] transition-colors duration-500"
             >
               Dot Design
             </a>

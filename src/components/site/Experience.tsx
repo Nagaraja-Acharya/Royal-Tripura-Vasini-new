@@ -66,8 +66,8 @@ export function Experience() {
               >
                 {/* Step number + connector line */}
                 <div className="flex flex-col items-center pt-1">
-                  <div className="h-8 w-8 sm:h-10 sm:w-10 border border-gold/50 grid place-items-center shrink-0 group-hover:bg-maroon group-hover:border-maroon transition-all duration-500">
-                    <span className="font-mark text-[9px] sm:text-[10px] text-gold group-hover:text-ivory transition-colors duration-500">{s.step}</span>
+                  <div className="h-8 w-8 sm:h-10 sm:w-10 border border-gold/50 grid place-items-center shrink-0 group-hover:bg-[#C8A45D] group-hover:border-[#C8A45D] transition-all duration-500">
+                    <span className="font-mark text-[9px] sm:text-[10px] text-gold group-hover:text-white transition-colors duration-500">{s.step}</span>
                   </div>
                   {i < steps.length - 1 && (
                     <div className="mt-3 w-px flex-1 bg-gradient-to-b from-gold/30 to-transparent min-h-[2rem]" />
@@ -76,7 +76,7 @@ export function Experience() {
 
                 {/* Content */}
                 <div className="pb-2">
-                  <h3 className="font-display text-2xl sm:text-3xl lg:text-4xl text-charcoal group-hover:text-maroon transition-colors duration-500">
+                  <h3 className="font-display text-2xl sm:text-3xl lg:text-4xl text-charcoal group-hover:text-[#C8A45D] transition-colors duration-500">
                     {s.title}
                   </h3>
                   <p className="mt-3 sm:mt-4 font-serif text-charcoal/65 text-sm sm:text-base lg:text-[17px] leading-[1.85]">
@@ -98,10 +98,10 @@ export function Experience() {
                 loading="lazy"
                 className="w-full h-[400px] sm:h-[520px] lg:h-[680px] object-cover shadow-luxe"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-noir/40 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
               {/* Floating quote */}
               <div className="absolute bottom-8 left-6 right-6">
-                <p className="font-display italic text-ivory text-xl sm:text-2xl leading-snug drop-shadow-lg">
+                <p className="font-display italic text-white text-xl sm:text-2xl leading-snug drop-shadow-lg">
                   "Every detail, composed<br />with devotion."
                 </p>
                 <div className="mt-3 h-px w-12 bg-gold" />

@@ -62,9 +62,9 @@ const packages = [
 
 export function Packages() {
   return (
-    <section className="relative bg-noir text-ivory py-24 sm:py-32 lg:py-44 overflow-hidden grain">
+    <section className="relative bg-[#FCFBF8] text-[#2B2B2B] py-24 sm:py-32 lg:py-44 overflow-hidden grain">
       {/* Background glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 h-[600px] w-[800px] rounded-full bg-maroon/20 blur-[160px] pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 h-[600px] w-[800px] rounded-full bg-[#C8A45D]/10 blur-[160px] pointer-events-none" />
 
       <div className="relative z-10 mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-12">
 
@@ -75,11 +75,11 @@ export function Packages() {
             <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.5em]">Tailored for You</span>
             <span className="h-px w-10 sm:w-12 bg-gold/40" />
           </div>
-          <h2 className="mt-8 display-xl text-ivory text-4xl sm:text-5xl lg:text-7xl">
+          <h2 className="mt-8 display-xl text-[#2B2B2B] text-4xl sm:text-5xl lg:text-7xl">
             Choose your<br />
             <span className="display-italic text-gradient-gold">royal celebration.</span>
           </h2>
-          <p className="mt-6 sm:mt-8 font-serif italic text-ivory/65 text-base sm:text-lg">
+          <p className="mt-6 sm:mt-8 font-serif italic text-[#3A312A]/60 text-base sm:text-lg">
             Three curated packages — each a complete royal experience, each priced to honour your occasion.
           </p>
         </div>
@@ -91,8 +91,8 @@ export function Packages() {
               key={pkg.name}
               className={`reveal relative flex flex-col border ${pkg.accent} transition-all duration-700 group ${
                 pkg.highlight
-                  ? "bg-gradient-to-b from-maroon-deep to-noir shadow-gold"
-                  : "bg-noir/60 hover:bg-maroon-deep/30"
+                  ? "bg-gradient-to-b from-[#C8A45D]/10 to-white shadow-gold ring-1 ring-[#C8A45D]/30"
+                  : "bg-white hover:bg-[#C8A45D]/5 shadow-soft ring-1 ring-[#C8A45D]/15"
               }`}
               style={{ ["--i" as never]: i }}
             >
@@ -101,14 +101,14 @@ export function Packages() {
               )}
               {pkg.highlight && (
                 <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-gold px-4 py-1">
-                  <span className="font-mark text-[9px] uppercase tracking-[0.4em] text-noir">Most Popular</span>
+                  <span className="font-mark text-[9px] uppercase tracking-[0.4em] text-white">Most Popular</span>
                 </div>
               )}
 
               <div className="p-8 sm:p-10 flex-1 flex flex-col">
                 {/* Package name */}
                 <div>
-                  <h3 className={`font-display text-4xl sm:text-5xl ${pkg.highlight ? "text-gradient-gold" : "text-ivory"}`}>
+                  <h3 className={`font-display text-4xl sm:text-5xl ${pkg.highlight ? "text-gradient-gold" : "text-[#2B2B2B]"}`}>
                     {pkg.name}
                   </h3>
                   <div className="mt-2 font-mark text-[10px] uppercase tracking-[0.4em] text-gold/60">{pkg.subtitle}</div>
@@ -122,7 +122,7 @@ export function Packages() {
                       <div className="mt-0.5 h-4 w-4 shrink-0 border border-gold/40 grid place-items-center">
                         <Check className="h-2.5 w-2.5 text-gold" strokeWidth={2.5} />
                       </div>
-                      <span className="font-serif text-ivory/75 text-sm sm:text-[15px] leading-relaxed">{f}</span>
+                      <span className="font-serif text-[#3A312A]/70 text-sm sm:text-[15px] leading-relaxed">{f}</span>
                     </li>
                   ))}
                 </ul>
@@ -130,7 +130,7 @@ export function Packages() {
                 {/* Price + CTA */}
                 <div className="mt-10 pt-8 border-t border-gold/15">
                   <div className="font-mark text-[10px] uppercase tracking-[0.4em] text-gold/60 mb-1">Pricing</div>
-                  <div className="font-display text-2xl text-ivory">{pkg.price}</div>
+                  <div className="font-display text-2xl text-[#2B2B2B]">{pkg.price}</div>
                   <Link
                     to="/contact"
                     className={`mt-6 btn-gold w-full text-center block ${
@@ -145,7 +145,7 @@ export function Packages() {
           ))}
         </div>
 
-        <p className="mt-12 text-center font-serif italic text-ivory/40 text-sm">
+        <p className="mt-12 text-center font-serif italic text-[#3A312A]/40 text-sm">
           All packages are fully customisable. Contact us for bespoke requirements.
         </p>
       </div>

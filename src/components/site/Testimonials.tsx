@@ -52,9 +52,9 @@ export function Testimonials() {
   const r = reviews[i];
 
   return (
-    <section className="relative bg-noir text-ivory py-24 sm:py-32 lg:py-44 overflow-hidden grain">
+    <section className="relative bg-[#FCFBF8] text-[#2B2B2B] py-24 sm:py-32 lg:py-44 overflow-hidden grain">
       {/* Giant quote mark */}
-      <div className="absolute top-16 left-1/2 -translate-x-1/2 font-display text-[14rem] sm:text-[20rem] lg:text-[28rem] leading-none text-gold/[0.05] select-none pointer-events-none">
+      <div className="absolute top-16 left-1/2 -translate-x-1/2 font-display text-[14rem] sm:text-[20rem] lg:text-[28rem] leading-none text-[#C8A45D]/[0.05] select-none pointer-events-none">
         "
       </div>
 
@@ -74,7 +74,7 @@ export function Testimonials() {
           <div className="min-h-[220px] sm:min-h-[260px] lg:min-h-[300px] flex flex-col items-center justify-center">
             <p
               key={i}
-              className="font-display italic text-2xl sm:text-3xl lg:text-5xl text-ivory leading-[1.35] animate-float-up"
+              className="font-display italic text-2xl sm:text-3xl lg:text-5xl text-[#2B2B2B] leading-[1.35] animate-float-up"
             >
               {r.text}
             </p>
@@ -87,7 +87,7 @@ export function Testimonials() {
               </div>
               <div className="h-px w-16 sm:w-20 bg-gold mb-5 sm:mb-6" />
               <div className="font-mark text-xs sm:text-sm uppercase tracking-[0.35em] text-gold">{r.name}</div>
-              <div className="text-[9px] sm:text-[10px] uppercase tracking-[0.4em] text-ivory/55 mt-2 sm:mt-3 font-mark">{r.role}</div>
+              <div className="text-[9px] sm:text-[10px] uppercase tracking-[0.4em] text-[#3A312A]/50 mt-2 sm:mt-3 font-mark">{r.role}</div>
             </div>
           </div>
 
@@ -96,19 +96,19 @@ export function Testimonials() {
             <button
               aria-label="Previous"
               onClick={() => setI((i - 1 + reviews.length) % reviews.length)}
-              className="grid place-items-center h-10 w-10 sm:h-12 sm:w-12 border border-gold/40 text-gold hover:bg-gold hover:text-noir transition-all duration-500"
+              className="grid place-items-center h-10 w-10 sm:h-12 sm:w-12 border border-[#C8A45D]/40 text-[#C8A45D] hover:bg-[#C8A45D] hover:text-white transition-all duration-500"
             >
               <ChevronLeft className="h-4 w-4 sm:h-5 sm:w-5" strokeWidth={1.4} />
             </button>
             <div className="flex items-center gap-2 sm:gap-3 font-mark text-xs text-gold/80">
               <span className="text-gold">{String(i + 1).padStart(2, "0")}</span>
               <span className="h-px w-6 sm:w-8 bg-gold/40" />
-              <span className="text-ivory/50">{String(reviews.length).padStart(2, "0")}</span>
+              <span className="text-[#3A312A]/45">{String(reviews.length).padStart(2, "0")}</span>
             </div>
             <button
               aria-label="Next"
               onClick={() => setI((i + 1) % reviews.length)}
-              className="grid place-items-center h-10 w-10 sm:h-12 sm:w-12 border border-gold/40 text-gold hover:bg-gold hover:text-noir transition-all duration-500"
+              className="grid place-items-center h-10 w-10 sm:h-12 sm:w-12 border border-[#C8A45D]/40 text-[#C8A45D] hover:bg-[#C8A45D] hover:text-white transition-all duration-500"
             >
               <ChevronRight className="h-4 w-4 sm:h-5 sm:w-5" strokeWidth={1.4} />
             </button>
@@ -120,7 +120,7 @@ export function Testimonials() {
           {cardReviews.map((rev, idx) => (
             <div
               key={rev.name}
-              className="reveal group border border-gold/15 p-7 sm:p-8 hover:border-gold/40 transition-all duration-700 hover:bg-maroon-deep/20"
+              className="reveal group border border-[#C8A45D]/15 bg-white p-7 sm:p-8 hover:border-[#C8A45D]/40 transition-all duration-700 hover:bg-[#C8A45D]/5 shadow-soft"
               style={{ ["--i" as never]: idx }}
             >
               {/* Stars */}
@@ -130,18 +130,18 @@ export function Testimonials() {
                 ))}
               </div>
 
-              <p className="font-serif italic text-ivory/80 text-base sm:text-[17px] leading-[1.85]">
+              <p className="font-serif italic text-[#3A312A]/80 text-base sm:text-[17px] leading-[1.85]">
                 "{rev.text}"
               </p>
 
               <div className="mt-8 flex items-center gap-4 border-t border-gold/15 pt-6">
                 {/* Avatar */}
-                <div className="h-10 w-10 sm:h-12 sm:w-12 shrink-0 border border-gold/40 grid place-items-center bg-maroon/20">
+                <div className="h-10 w-10 sm:h-12 sm:w-12 shrink-0 border border-[#C8A45D]/40 grid place-items-center bg-[#C8A45D]/10">
                   <span className="font-mark text-[10px] sm:text-xs text-gold">{rev.initials}</span>
                 </div>
                 <div>
                   <div className="font-mark text-[10px] uppercase tracking-[0.3em] text-gold">{rev.name}</div>
-                  <div className="font-serif italic text-ivory/45 text-xs mt-1">{rev.role}</div>
+                  <div className="font-serif italic text-[#3A312A]/45 text-xs mt-1">{rev.role}</div>
                 </div>
               </div>
             </div>
@@ -150,7 +150,7 @@ export function Testimonials() {
 
         {/* Google rating badge */}
         <div className="mt-16 sm:mt-20 flex justify-center reveal" style={{ ["--i" as never]: 3 }}>
-          <div className="inline-flex items-center gap-5 border border-gold/20 px-7 py-4 bg-noir/60 backdrop-blur-sm">
+          <div className="inline-flex items-center gap-5 border border-[#C8A45D]/25 px-7 py-4 bg-white/80 backdrop-blur-sm shadow-soft">
             <div className="text-center">
               <div className="font-display text-4xl text-gradient-gold leading-none">4.9</div>
               <div className="flex items-center gap-0.5 mt-1.5 justify-center">
@@ -162,7 +162,7 @@ export function Testimonials() {
             <div className="w-px h-10 bg-gold/20" />
             <div>
               <div className="font-mark text-[10px] uppercase tracking-[0.4em] text-gold/80">Google Rating</div>
-              <div className="font-serif italic text-ivory/55 text-sm mt-1">Based on 500+ reviews</div>
+              <div className="font-serif italic text-[#3A312A]/50 text-sm mt-1">Based on 500+ reviews</div>
             </div>
           </div>
         </div>
