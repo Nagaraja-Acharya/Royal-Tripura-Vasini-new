@@ -29,8 +29,10 @@ export function AboutSnippet() {
             />
             {/* Floating badge */}
             <div className="absolute -bottom-5 left-6 sm:left-10 bg-[#F5E8D3] text-[#2B2B2B] px-6 py-4 shadow-luxe flex items-center gap-4">
-              <div className="font-display text-4xl text-gradient-gold leading-none">7K</div>
-              <div className="text-[9px] uppercase tracking-[0.4em] text-gold/70 leading-relaxed">Seating<br />Capacity</div>
+              <div className="leading-none">
+                <div className="font-display text-3xl text-gradient-gold leading-none">1.5K – 7K</div>
+                <div className="text-[9px] uppercase tracking-[0.4em] text-gold/70 leading-relaxed mt-1">Seating<br />Capacity</div>
+              </div>
             </div>
           </div>
 
@@ -51,7 +53,7 @@ export function AboutSnippet() {
             </p>
 
             <p className="mt-4 font-sans text-charcoal/55 text-sm sm:text-base leading-[1.9]">
-              Royal Tripura Vasini stands as the region's most distinguished event destination — a sprawling palace-style complex offering unmatched capacity, luxury rooms, and world-class amenities, all under one majestic roof.
+              Royal Tripura Vasini stands as the region's most distinguished event destination — a sprawling palace-style complex offering unmatched capacity, luxury rooms, and world-class amenities, all under one majestic roof. With flexible seating from <span className="text-[#C8A45D] font-medium">1,500 to 7,000 guests</span>, we scale seamlessly to every occasion.
             </p>
 
             {/* Stats row */}

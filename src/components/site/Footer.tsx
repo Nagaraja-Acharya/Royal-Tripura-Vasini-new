@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { Instagram, Facebook, Youtube } from "lucide-react";
 import logoImg from "@/photos/ROYAL Tripuravasini logo pdf-07.webp";
 
 export function Footer() {
@@ -33,6 +34,37 @@ export function Footer() {
             <div className="mt-6 sm:mt-8 inline-flex items-center gap-3 text-gold/70">
               <span className="h-px w-10 bg-gold/40" />
               <span className="font-mark text-[9px] sm:text-[10px] uppercase tracking-[0.4em]">Tripura · India</span>
+            </div>
+
+            {/* Social Icons */}
+            <div className="mt-6 sm:mt-8 flex items-center gap-3">
+              <a
+                href="https://www.instagram.com/theroyal_tripuravasini?igsh=MTZobGNqbnA5dzZhYg%3D%3D&utm_source=qr"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="group grid place-items-center h-9 w-9 border border-[#C8A45D]/30 text-[#C8A45D]/70 hover:border-[#C8A45D] hover:text-[#C8A45D] hover:bg-[#C8A45D]/8 transition-all duration-500"
+              >
+                <Instagram className="h-3.5 w-3.5" strokeWidth={1.5} />
+              </a>
+              <a
+                href="https://www.facebook.com/share/1HeWZQKSNa/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                className="group grid place-items-center h-9 w-9 border border-[#C8A45D]/30 text-[#C8A45D]/70 hover:border-[#C8A45D] hover:text-[#C8A45D] hover:bg-[#C8A45D]/8 transition-all duration-500"
+              >
+                <Facebook className="h-3.5 w-3.5" strokeWidth={1.5} />
+              </a>
+              <a
+                href="https://youtube.com/@royaltripuravasini?si=-S7BmWK-G2qC1cyC"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube"
+                className="group grid place-items-center h-9 w-9 border border-[#C8A45D]/30 text-[#C8A45D]/70 hover:border-[#C8A45D] hover:text-[#C8A45D] hover:bg-[#C8A45D]/8 transition-all duration-500"
+              >
+                <Youtube className="h-3.5 w-3.5" strokeWidth={1.5} />
+              </a>
             </div>
           </div>
 
